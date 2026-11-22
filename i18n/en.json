@@ -1,0 +1,1187 @@
+{
+  "Hero": {
+    "logoAlt": "Bytes logo",
+    "available": "Available for new projects",
+    "titleLine1": "I build custom web applications",
+    "titleLine2": "tailored for businesses.",
+    "subtitle": "From initial idea to production."
+  },
+  "Sphere": {
+    "items": {
+      "projects": {
+        "label": "Projects",
+        "hint": "Selected work"
+      },
+      "stack": {
+        "label": "Stack",
+        "hint": "Technologies I master"
+      },
+      "contact": {
+        "label": "Contact",
+        "hint": "Let's talk about your project"
+      }
+    },
+    "projects": [
+      {
+        "category": "Web",
+        "description": "Web application for designing and customizing home floor plans"
+      },
+      {
+        "category": "Web",
+        "description": "Web application for construction project management"
+      }
+    ],
+    "stacks": [
+      {
+        "group": "Frontend",
+        "items": [
+          "Angular",
+          "React",
+          "Next.js",
+          "TypeScript",
+          "Ionic",
+          "RxJS",
+          "NgRx",
+          "Signals",
+          "Zustand",
+          "TanStack Query",
+          "React Hook Form",
+          "HTML",
+          "SCSS",
+          "Tailwind",
+          "Angular Material",
+          "LitElement",
+          "Cells",
+          "Gluon"
+        ]
+      },
+      {
+        "group": "WordPress",
+        "items": [
+          "Theme customization",
+          "Plugins",
+          "WP REST API",
+          "ACF"
+        ]
+      },
+      {
+        "group": "Backend",
+        "items": [
+          "Node.js",
+          "NestJS",
+          "REST APIs",
+          "WebSockets",
+          "RabbitMQ",
+          "Swagger",
+          "Prisma",
+          "Java",
+          "Fastify",
+          "Sequelize",
+          "JWT",
+          "OAuth2",
+          "Bcrypt",
+          "Argon2",
+          "HMAC",
+          "Helmet"
+        ]
+      },
+      {
+        "group": "AI & Automation",
+        "items": [
+          "MCP",
+          "AI development tools",
+          "Prompt engineering"
+        ]
+      },
+      {
+        "group": "Cloud & DevOps",
+        "items": [
+          "AWS EC2",
+          "AWS S3",
+          "AWS RDS",
+          "AWS Lambda",
+          "CloudFront",
+          "Docker",
+          "Kubernetes",
+          "CI/CD",
+          "Jenkins"
+        ]
+      },
+      {
+        "group": "Databases",
+        "items": [
+          "PostgreSQL",
+          "MySQL",
+          "Redis",
+          "MongoDB"
+        ]
+      },
+      {
+        "group": "Testing",
+        "items": [
+          "Jest",
+          "Playwright",
+          "Jasmine",
+          "Karma",
+          "React Testing Library"
+        ]
+      },
+      {
+        "group": "Standards & Documentation",
+        "items": [
+          "OpenSpec",
+          "Technical documentation",
+          "Schema validation"
+        ]
+      },
+      {
+        "group": "Other",
+        "items": [
+          "Git",
+          "Agile/Scrum",
+          "ARIA",
+          "Angular CDK",
+          "axe-core",
+          "i18n",
+          "ngx-translate",
+          "Jira",
+          "Confluence"
+        ]
+      }
+    ],
+    "aboutLink": "Read the full story →"
+  },
+  "Blog": {
+    "tagline": "Recent articles",
+    "title": "Journal",
+    "subtitle": "Technical notes, essays, and lessons learned from the trenches.",
+    "searchPlaceholder": "Search articles...",
+    "filterByTag": "Filter by tag",
+    "tagsSelected": "{count, plural, one {# tag selected} other {# tags selected}}",
+    "searchTag": "Search tag...",
+    "all": "All",
+    "loading": "Loading..."
+  },
+  "ContactForm": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "subject": "Subject",
+    "selectService": "Select a service",
+    "message": "Message",
+    "sending": "Sending...",
+    "send": "Send message",
+    "services": {
+      "webDesign": "Web design and layout",
+      "speed": "Speed optimization",
+      "mobile": "Mobile adaptation",
+      "ux": "UX improvement",
+      "accessibility": "Web accessibility",
+      "animations": "Animations and interactivity",
+      "redesign": "Website redesign",
+      "liveChat": "Live chat integration",
+      "i18n": "Internationalization and translation",
+      "restApi": "REST API development",
+      "payments": "Payment gateways",
+      "bookings": "Bookings and appointments",
+      "forms": "Forms and lead management",
+      "auth": "Authentication and user management",
+      "crm": "CRM integration",
+      "automation": "Automation",
+      "roles": "Roles and permissions system",
+      "adminPanels": "Admin panels and dashboards",
+      "ecommerce": "Online store (e-commerce)",
+      "backend": "Custom database and backend",
+      "integrations": "Third-party system integrations",
+      "notifications": "Automated emails and notifications",
+      "deployment": "Deployment, hosting, and maintenance",
+      "seo": "SEO",
+      "migration": "Legacy system and spreadsheet migration"
+    }
+  },
+  "SuccessModal": {
+    "title": "Message sent!",
+    "message": "Thanks for reaching out. We'll get back to you as soon as possible.",
+    "close": "Close"
+  },
+  "Navbar": {
+    "home": "Home",
+    "services": "Services",
+    "blog": "Blog",
+    "contact": "Contact",
+    "openMenu": "Open navigation menu"
+  },
+  "ContactValidation": {
+    "nameMin": "Name must be at least 2 characters",
+    "nameMax": "Name must be less than 50 characters",
+    "nameRegex": "Name can only contain letters",
+    "emailInvalid": "Invalid email",
+    "phoneInvalid": "Invalid phone number. Include country code, e.g.: +34 612345678",
+    "messageMin": "Message must be at least 10 characters",
+    "messageMax": "Message must be less than 1000 characters",
+    "serviceInvalid": "Select a valid service"
+  },
+  "Services": {
+    "title": "Services",
+    "slogan": "Scalable web development",
+    "description": "From your first MVP to enterprise platforms.",
+    "categories": {
+      "Frontend": "Frontend",
+      "Backend": "Backend"
+    },
+    "items": {
+      "web-design": {
+        "title": "Web Design & Layout",
+        "description": "Attractive and functional interfaces.",
+        "cta": "Start my design",
+        "points": [
+          "Custom design.",
+          "Pixel-perfect implementation.",
+          "Consistent typography, color system, and visual hierarchy.",
+          "Designs optimized for readability and conversion.",
+          "Cross-browser compatibility (Chrome, Firefox, Safari, and Edge)."
+        ],
+        "heroQuestion": "Is your website making the right first impression?",
+        "whyItMatters": "You have less than 3 seconds to convince a visitor to stay. A poorly designed website doesn't just look bad: it drives potential clients away. Good design builds trust, conveys professionalism, and guides users toward action.",
+        "factors": [
+          {
+            "title": "Brand consistency",
+            "description": "Every color, typeface, and spacing rule aligns with your visual identity so the website feels like a natural extension of your business."
+          },
+          {
+            "title": "Visual hierarchy",
+            "description": "Content is structured so the user's eye flows naturally from the most important information to the call to action."
+          },
+          {
+            "title": "Conversion-focused design",
+            "description": "Every section has a clear purpose: guiding visitors to contact you, not just browse."
+          },
+          {
+            "title": "Cross-browser compatibility",
+            "description": "Your design works consistently across Chrome, Firefox, Safari, and Edge on any device."
+          },
+          {
+            "title": "Performance-optimized design",
+            "description": "Assets are optimized so the site loads fast without sacrificing visual quality."
+          }
+        ],
+        "benefits": [
+          "Visitors trust your business from the first second.",
+          "Lower bounce rate.",
+          "More leads and conversions from the same traffic.",
+          "A professional image that supports your pricing.",
+          "A scalable design system for business growth."
+        ],
+        "faqs": [
+          {
+            "question": "Do I need to provide a design or do you create it from scratch?",
+            "answer": "Both options are available. If you have Figma files or brand guidelines, we use them. Otherwise, we design from scratch based on your business and goals."
+          },
+          {
+            "question": "Will I be able to update content later?",
+            "answer": "Yes. It includes a CMS or documentation so you can update text and images without touching code."
+          },
+          {
+            "question": "How many revisions are included?",
+            "answer": "Two revision rounds are included. Additional rounds are quoted separately."
+          },
+          {
+            "question": "Do you design for mobile too?",
+            "answer": "Yes. The approach is mobile-first from the start."
+          }
+        ],
+        "useCases": [
+          "A clinic needing a professional presence to build trust.",
+          "A freelancer whose site no longer reflects the quality of their work.",
+          "A full company rebrand.",
+          "A startup needing a presentable site for investors."
+        ]
+      },
+      "speed-optimization": {
+        "title": "Speed Optimization",
+        "description": "Load time improvements for UX and SEO.",
+        "cta": "Speed up my site",
+        "points": [
+          "Full audit with Lighthouse and Core Web Vitals.",
+          "Image compression and modern formats (WebP, AVIF).",
+          "Code splitting, lazy loading, and bundle size reduction.",
+          "Caching strategies and CDN configuration.",
+          "Target score of 90+ on PageSpeed Insights."
+        ],
+        "heroQuestion": "Is a slow website costing you customers every day?",
+        "whyItMatters": "53% of mobile users abandon a site that takes more than 3 seconds to load. Speed is also a direct ranking factor on Google.",
+        "factors": [
+          {
+            "title": "Core Web Vitals",
+            "description": "Optimization of LCP, INP, and CLS to improve user experience."
+          },
+          {
+            "title": "Image optimization",
+            "description": "Compression and conversion to modern formats without visible quality loss."
+          },
+          {
+            "title": "JavaScript bundle size",
+            "description": "Dependency reduction, tree shaking, and code splitting."
+          },
+          {
+            "title": "Caching and CDN",
+            "description": "Delivering assets from locations closer to the user."
+          },
+          {
+            "title": "Server response time",
+            "description": "Backend optimization, database queries, and response compression."
+          }
+        ],
+        "benefits": [
+          "Better Google rankings.",
+          "Lower bounce rate.",
+          "Higher conversion rate.",
+          "Lower infrastructure costs.",
+          "Measurable improvement in PageSpeed Insights."
+        ],
+        "faqs": [
+          {
+            "question": "How do I know if my site is slow?",
+            "answer": "Use Google PageSpeed Insights. A mobile score below 70 indicates issues."
+          },
+          {
+            "question": "Does it break the design?",
+            "answer": "No. Only the technical layer is optimized without changing the visual design."
+          },
+          {
+            "question": "How much does it improve?",
+            "answer": "Between 40% and 70% in most cases."
+          },
+          {
+            "question": "Is it ongoing maintenance?",
+            "answer": "No, it's a one-time optimization with optional follow-up reviews."
+          }
+        ],
+        "useCases": [
+          "An e-commerce store with slow loading losing sales.",
+          "A site with good content but poor technical SEO.",
+          "A high-traffic blog with low retention.",
+          "Ad landing pages with low performance."
+        ]
+      },
+      "mobile-adaptation": {
+        "title": "Mobile Adaptation",
+        "description": "Websites that work seamlessly on any device.",
+        "cta": "Make my site mobile-ready",
+        "points": [
+          "Responsive design with modern CSS.",
+          "Touch-friendly interaction.",
+          "Adapted typography and spacing.",
+          "Testing on iOS and Android.",
+          "Mobile-first approach."
+        ],
+        "heroQuestion": "Are you losing more than half of your visitors on mobile?",
+        "whyItMatters": "Over 60% of web traffic is mobile. A non-adapted site loses users immediately.",
+        "factors": [
+          {
+            "title": "True responsiveness",
+            "description": "Full adaptation across screen sizes."
+          },
+          {
+            "title": "Touch interaction",
+            "description": "Designed for finger navigation."
+          },
+          {
+            "title": "Mobile performance",
+            "description": "Optimized for slower networks."
+          },
+          {
+            "title": "Real-device testing",
+            "description": "Testing on physical devices."
+          },
+          {
+            "title": "Mobile-first",
+            "description": "Designed from mobile up to desktop."
+          }
+        ],
+        "benefits": [
+          "No loss of mobile visitors.",
+          "Better SEO.",
+          "Better user experience.",
+          "Higher retention.",
+          "Consistency across all devices."
+        ],
+        "faqs": [
+          {
+            "question": "It looks fine on my phone, why change it?",
+            "answer": "A single device doesn't represent all real-world cases."
+          },
+          {
+            "question": "Is it a redesign?",
+            "answer": "No, it's an adaptation."
+          },
+          {
+            "question": "Does it affect desktop?",
+            "answer": "No."
+          },
+          {
+            "question": "How is it tested?",
+            "answer": "Using emulators and real devices."
+          }
+        ],
+        "useCases": [
+          "A restaurant with an unreadable menu on mobile.",
+          "A form that doesn't work on phones.",
+          "High mobile bounce rate.",
+          "An older site without responsive layout."
+        ]
+      },
+      "ux": {
+        "title": "UX Improvement",
+        "description": "Optimized user flows to boost conversions.",
+        "cta": "Improve UX",
+        "points": [
+          "User flow analysis.",
+          "Heuristic evaluation.",
+          "Navigation simplification.",
+          "Clear CTAs.",
+          "Usability testing."
+        ],
+        "heroQuestion": "Do users visit and leave without taking action?",
+        "whyItMatters": "Without UX, there is no conversion.",
+        "factors": [
+          {
+            "title": "User flow",
+            "description": "Identifying drop-off points."
+          },
+          {
+            "title": "Information architecture",
+            "description": "Clear content structure."
+          },
+          {
+            "title": "CTAs",
+            "description": "Clear actions per page."
+          },
+          {
+            "title": "Friction reduction",
+            "description": "Less noise, more clarity."
+          },
+          {
+            "title": "Heuristics",
+            "description": "Standard usability evaluation."
+          }
+        ],
+        "benefits": [
+          "More conversions.",
+          "Less support overhead.",
+          "Greater clarity.",
+          "Lower acquisition cost.",
+          "Better overall experience."
+        ],
+        "faqs": [
+          {
+            "question": "How do you detect UX issues?",
+            "answer": "Through heuristic analysis, user flows, and analytics review."
+          },
+          {
+            "question": "Do you change the visual design?",
+            "answer": "Only when it affects usability."
+          },
+          {
+            "question": "How is the impact measured?",
+            "answer": "By comparing before-and-after metrics (conversions, bounce rate, etc.)."
+          },
+          {
+            "question": "Why aren't my visits converting?",
+            "answer": "Usually due to UX issues like lack of clarity or flow friction."
+          }
+        ],
+        "useCases": [
+          "A SaaS product with signups but low activation.",
+          "A clinic with traffic but few inquiries.",
+          "An e-commerce store with cart abandonment.",
+          "A portfolio with no contact requests."
+        ]
+      },
+      "accessibility": {
+        "title": "Web Accessibility",
+        "description": "WCAG compliance for all users.",
+        "cta": "Make my site accessible",
+        "points": [
+          "WCAG 2.1 AA audit.",
+          "Semantic HTML and ARIA.",
+          "Keyboard navigation.",
+          "Proper color contrast.",
+          "Screen reader compatibility."
+        ],
+        "heroQuestion": "Does your website exclude 1 in 6 users?",
+        "whyItMatters": "Accessibility is a legal and business requirement in many countries.",
+        "factors": [
+          {
+            "title": "WCAG AA",
+            "description": "Compliance with international standards."
+          },
+          {
+            "title": "Semantic HTML",
+            "description": "Clear structure for assistive technologies."
+          },
+          {
+            "title": "Keyboard access",
+            "description": "Navigation without a mouse."
+          },
+          {
+            "title": "Screen readers",
+            "description": "Full compatibility."
+          },
+          {
+            "title": "Contrast",
+            "description": "Readability for all users."
+          }
+        ],
+        "benefits": [
+          "Broader reach.",
+          "Lower legal risk.",
+          "Better SEO.",
+          "Better overall UX.",
+          "Regulatory compliance."
+        ],
+        "faqs": [
+          {
+            "question": "Is it legally required?",
+            "answer": "It depends on the country and business type, but requirements are increasing."
+          },
+          {
+            "question": "Does it change the design?",
+            "answer": "Usually no; most changes are technical adjustments."
+          },
+          {
+            "question": "What level is targeted?",
+            "answer": "WCAG 2.1 AA as the standard."
+          },
+          {
+            "question": "Do I get a report?",
+            "answer": "Yes, covering all changes made."
+          }
+        ],
+        "useCases": [
+          "Public sector or regulated companies.",
+          "Businesses facing legal claims.",
+          "Clinics serving older users.",
+          "Expansion into regulated markets."
+        ]
+      },
+      "animations": {
+        "title": "Animations & Interactivity",
+        "description": "Microinteractions that enhance experience without hurting performance.",
+        "cta": "Bring my site to life",
+        "points": [
+          "Animations with Framer Motion or GSAP.",
+          "UI microinteractions.",
+          "Smooth transitions.",
+          "Reduced motion support.",
+          "Skeleton loaders."
+        ],
+        "heroQuestion": "Does your website feel static and lifeless?",
+        "whyItMatters": "Animations improve product perception and guide attention.",
+        "factors": [
+          {
+            "title": "Purposeful animation",
+            "description": "Animating only what adds value."
+          },
+          {
+            "title": "Performance",
+            "description": "GPU usage and optimized CSS."
+          },
+          {
+            "title": "Reduced motion",
+            "description": "Respecting accessibility preferences."
+          },
+          {
+            "title": "Scroll animations",
+            "description": "Progressive content reveals."
+          },
+          {
+            "title": "Microinteractions",
+            "description": "Immediate feedback to the user."
+          }
+        ],
+        "benefits": [
+          "Higher perceived quality.",
+          "Greater retention.",
+          "Smoother experience.",
+          "Better visual feedback.",
+          "Mobile-friendly."
+        ],
+        "faqs": [
+          {
+            "question": "Do animations hurt performance?",
+            "answer": "Not when implemented properly."
+          },
+          {
+            "question": "Can they be disabled?",
+            "answer": "Yes, via prefers-reduced-motion."
+          },
+          {
+            "question": "Will they be over-the-top?",
+            "answer": "No, they're tailored to a subtle or pronounced style depending on the project."
+          },
+          {
+            "question": "Do they work on mobile?",
+            "answer": "Yes, adapted for performance and battery life."
+          }
+        ],
+        "useCases": [
+          "Creative agencies.",
+          "SaaS products seeking a more polished interface.",
+          "Modern portfolios.",
+          "Dynamic landing pages."
+        ]
+      },
+      "redesign": {
+        "title": "Website Redesign",
+        "description": "Modernizing legacy websites without losing brand identity.",
+        "cta": "Modernize my site",
+        "points": [
+          "Full audit.",
+          "Fresh modern design.",
+          "Content migration.",
+          "Improved structure.",
+          "Preserved SEO."
+        ],
+        "heroQuestion": "Is your website older than your latest client?",
+        "whyItMatters": "An outdated website reduces trust and conversions.",
+        "factors": [
+          {
+            "title": "Audit",
+            "description": "Analysis of the current state."
+          },
+          {
+            "title": "SEO",
+            "description": "Preserving search rankings."
+          },
+          {
+            "title": "Migration",
+            "description": "Zero content loss."
+          },
+          {
+            "title": "Modern stack",
+            "description": "Current technologies."
+          },
+          {
+            "title": "Brand evolution",
+            "description": "Modernization without losing identity."
+          }
+        ],
+        "benefits": [
+          "Better first impression.",
+          "Better SEO.",
+          "Higher conversion rate.",
+          "Easier to maintain.",
+          "Solid foundation."
+        ],
+        "faqs": [
+          {
+            "question": "Will I lose rankings?",
+            "answer": "Not if redirects and SEO are properly managed."
+          },
+          {
+            "question": "How long does it take?",
+            "answer": "Typically between 4 and 8 weeks."
+          },
+          {
+            "question": "Do I need new content?",
+            "answer": "Not necessarily; existing content can be migrated."
+          },
+          {
+            "question": "Will the site go down?",
+            "answer": "No, work happens in a staging environment."
+          }
+        ],
+        "useCases": [
+          "Outdated site with no recent updates.",
+          "Rebranding.",
+          "Growing business.",
+          "Competitors with superior design."
+        ]
+      },
+      "live-chat": {
+        "title": "Live Chat",
+        "description": "Chat integration for real-time support.",
+        "cta": "Add chat",
+        "points": [
+          "Integration with Intercom, Crisp, or Tawk.to.",
+          "Custom widget.",
+          "Automated messages.",
+          "Mobile optimization.",
+          "Conversation analytics."
+        ],
+        "heroQuestion": "Are you losing customers because you don't reply in time?",
+        "whyItMatters": "Chat converts high-intent users immediately.",
+        "factors": [
+          {
+            "title": "Platform",
+            "description": "Selection based on your needs."
+          },
+          {
+            "title": "Custom widget",
+            "description": "Visual integration with the website."
+          },
+          {
+            "title": "Automation",
+            "description": "Automated messages and offline forms."
+          },
+          {
+            "title": "Mobile",
+            "description": "Optimized for phones."
+          },
+          {
+            "title": "Analytics",
+            "description": "Interaction insights."
+          }
+        ],
+        "benefits": [
+          "More leads.",
+          "Instant replies.",
+          "Higher conversion rate.",
+          "Greater trust.",
+          "User insights."
+        ],
+        "faqs": [
+          {
+            "question": "Do I need to be online all the time?",
+            "answer": "No, automations and offline forms handle off-hours."
+          },
+          {
+            "question": "Which platform is best?",
+            "answer": "It depends on the use case: Crisp, Intercom, or Tawk.to."
+          },
+          {
+            "question": "Does it affect performance?",
+            "answer": "It loads asynchronously without blocking the page."
+          },
+          {
+            "question": "What data can be seen?",
+            "answer": "Current page, history, and user device."
+          }
+        ],
+        "useCases": [
+          "Clinics with frequent questions.",
+          "B2B businesses needing to close leads fast.",
+          "E-commerce stores with pre-purchase questions.",
+          "Businesses with slow email support."
+        ]
+      },
+      "internationalization": {
+        "title": "Internationalization & Translation",
+        "description": "Multilingual websites for global markets.",
+        "cta": "Expand internationally",
+        "points": [
+          "i18n setup.",
+          "Language switcher.",
+          "RTL support.",
+          "Language-specific SEO.",
+          "Translation workflows."
+        ],
+        "heroQuestion": "Is language limiting your market?",
+        "whyItMatters": "Users convert more in their native language.",
+        "factors": [
+          {
+            "title": "i18n architecture",
+            "description": "Structure built for multiple languages."
+          },
+          {
+            "title": "International SEO",
+            "description": "Proper URLs and hreflang tags."
+          },
+          {
+            "title": "RTL",
+            "description": "Support for right-to-left languages."
+          },
+          {
+            "title": "Translation",
+            "description": "External translation workflows."
+          },
+          {
+            "title": "Auto-detection",
+            "description": "Language based on browser settings."
+          }
+        ],
+        "benefits": [
+          "Access to new markets.",
+          "Global SEO.",
+          "Better international experience.",
+          "Scalability.",
+          "No need to rebuild the site."
+        ],
+        "faqs": [
+          {
+            "question": "Is it just translation?",
+            "answer": "No, it includes full i18n architecture."
+          },
+          {
+            "question": "Can more languages be added later?",
+            "answer": "Yes, if structured properly from the start."
+          },
+          {
+            "question": "Who translates the content?",
+            "answer": "Your team or client through a translation platform."
+          },
+          {
+            "question": "Does Google index separate languages?",
+            "answer": "Yes, with hreflang and language-specific paths."
+          }
+        ],
+        "useCases": [
+          "SaaS expanding across Europe.",
+          "Clinic in a multicultural area.",
+          "International e-commerce.",
+          "Businesses with a global audience."
+        ]
+      },
+      "rest-api": {
+        "title": "REST API Development",
+        "description": "Robust and scalable APIs to connect your services and platforms.",
+        "cta": "Build my API",
+        "points": [
+          "REST API design following industry best practices.",
+          "Authentication and authorization with JWT or OAuth2.",
+          "Complete documentation with Swagger / OpenAPI.",
+          "Rate limiting, error handling, and data validation.",
+          "Versioning strategy for long-term maintainability."
+        ],
+        "heroQuestion": "Do your systems run separately without talking to each other?",
+        "whyItMatters": "A well-designed API is the foundation of any modern digital product. Without it, your frontend, mobile app, external tools, and internal systems can't communicate—causing manual work, duplicate data, and brittle integrations.",
+        "factors": [
+          {
+            "title": "Resource-oriented design",
+            "description": "Endpoints are structured around resources and HTTP verbs following REST conventions for ease of use."
+          },
+          {
+            "title": "Authentication and authorization",
+            "description": "JWT or OAuth2 to secure controlled access using roles and permissions."
+          },
+          {
+            "title": "Validation and error handling",
+            "description": "Every request is validated before processing, and errors return structured, consistent responses."
+          },
+          {
+            "title": "Rate limiting",
+            "description": "Protection against abuse, scraping, or overload via rate limiting."
+          },
+          {
+            "title": "Documentation",
+            "description": "Auto-generated OpenAPI documentation to simplify integration."
+          }
+        ],
+        "benefits": [
+          "A single source of truth for web, mobile, and third parties.",
+          "Faster development of new features.",
+          "Easy integration with partners or external clients.",
+          "System evolution without breaking existing integrations.",
+          "Fewer bugs by decoupling frontend and backend."
+        ],
+        "faqs": [
+          {
+            "question": "Do I need an API if I already have a website?",
+            "answer": "Not essential for a simple website, but necessary if you plan mobile apps, integrations, or system expansion."
+          },
+          {
+            "question": "REST or GraphQL?",
+            "answer": "REST is simpler and more standard. GraphQL is useful when clients need very different data shapes. Most projects start with REST."
+          },
+          {
+            "question": "How do you handle breaking changes?",
+            "answer": "Using versions (/v1, /v2) to preserve compatibility with existing systems."
+          },
+          {
+            "question": "Does documentation update automatically?",
+            "answer": "Yes, it is generated from code via OpenAPI."
+          }
+        ],
+        "useCases": [
+          "Web and mobile apps sharing data.",
+          "Third-party integrations.",
+          "Migration from a monolith to a modern architecture.",
+          "SaaS exposing data to customers."
+        ]
+      },
+      "payment-gateways": {
+        "title": "Payment Gateways",
+        "description": "Secure integrations with Stripe, PayPal, and other providers.",
+        "cta": "Accept online payments",
+        "points": [
+          "Integration with Stripe or PayPal for one-time payments and subscriptions.",
+          "PCI-compliant secure checkout.",
+          "Webhook handling for confirmations and refunds.",
+          "Automated invoices and receipts.",
+          "Multi-currency support."
+        ],
+        "heroQuestion": "Are you losing sales because you don't accept online payments?",
+        "whyItMatters": "Every friction point in checkout reduces conversions. A slow or confusing payment system directly impacts revenue.",
+        "factors": [
+          {
+            "title": "Provider selection",
+            "description": "Stripe as the primary option for its global coverage and ease of use."
+          },
+          {
+            "title": "PCI compliance",
+            "description": "Card data never touches your server through tokenization."
+          },
+          {
+            "title": "Reliable webhooks",
+            "description": "Payment events handled with idempotency to prevent duplicates."
+          },
+          {
+            "title": "Subscriptions",
+            "description": "Full support for recurring billing and plan management."
+          },
+          {
+            "title": "Multi-currency",
+            "description": "Charges adapted automatically to the user's currency."
+          }
+        ],
+        "benefits": [
+          "Automated payments without manual processes.",
+          "Higher checkout conversions.",
+          "Recurring revenue with subscriptions.",
+          "Less administrative workload.",
+          "Complete payment history."
+        ],
+        "faqs": [
+          {
+            "question": "Does Stripe work in Spain?",
+            "answer": "Yes, it supports EUR and full operations in Spain."
+          },
+          {
+            "question": "What happens if a payment fails?",
+            "answer": "Webhooks and automatic retries are triggered."
+          },
+          {
+            "question": "Can I use it without a company?",
+            "answer": "Yes, as a sole trader/freelancer or individual with identity verification."
+          },
+          {
+            "question": "How do refunds work?",
+            "answer": "They are managed from Stripe or the admin panel."
+          }
+        ],
+        "useCases": [
+          "Clinics with paid bookings.",
+          "Freelancers billing online.",
+          "SaaS products with subscriptions.",
+          "E-commerce stores with optimized checkout."
+        ]
+      },
+      "bookings": {
+        "title": "Bookings & Appointments",
+        "description": "Online booking system without calls or emails.",
+        "cta": "Set up bookings",
+        "points": [
+          "Real-time availability calendar.",
+          "Automated email or SMS reminders.",
+          "Google Calendar sync.",
+          "Self-service rescheduling and cancellation.",
+          "Appointment admin panel."
+        ],
+        "heroQuestion": "How many appointments do you miss without online booking?",
+        "whyItMatters": "Users want to book anytime. Without an automated system, you lose clients outside business hours.",
+        "factors": [
+          {
+            "title": "Real-time availability",
+            "description": "Automatic sync with external calendars."
+          },
+          {
+            "title": "Reminders",
+            "description": "Reducing no-shows with automated notifications."
+          },
+          {
+            "title": "Rescheduling",
+            "description": "Users can change appointments without manual intervention."
+          },
+          {
+            "title": "Custom rules",
+            "description": "Blocking dates, minimum lead times, and buffers between appointments."
+          },
+          {
+            "title": "Admin panel",
+            "description": "Centralized management of all bookings."
+          }
+        ],
+        "benefits": [
+          "24/7 bookings.",
+          "Fewer no-shows.",
+          "No calendar conflicts.",
+          "Less manual work.",
+          "Better user experience."
+        ],
+        "faqs": [
+          {
+            "question": "Can users book without calling?",
+            "answer": "Yes, completely automated."
+          },
+          {
+            "question": "Can I block off dates?",
+            "answer": "Yes, from the admin panel."
+          },
+          {
+            "question": "Can I charge when booking?",
+            "answer": "Yes, via payment integration."
+          },
+          {
+            "question": "What if they don't show up?",
+            "answer": "Reminders and upfront payments help reduce no-shows."
+          }
+        ],
+        "useCases": [
+          "Clinics.",
+          "Consultants.",
+          "Beauty and wellness centers.",
+          "Professional services."
+        ]
+      },
+      "forms-leads": {
+        "title": "Forms & Lead Capture",
+        "description": "Automated capture and management of potential clients.",
+        "cta": "Capture more leads",
+        "points": [
+          "Forms with conditional logic.",
+          "Automatic routing to CRM or email.",
+          "Anti-spam protection.",
+          "Lead scoring.",
+          "Contact management dashboard."
+        ],
+        "heroQuestion": "Are you losing customers because of basic forms?",
+        "whyItMatters": "A simple form doesn't manage leads—it just sends them. Without follow-up, opportunities slip away.",
+        "factors": [
+          {
+            "title": "Form design",
+            "description": "Forms optimized for conversion."
+          },
+          {
+            "title": "Routing",
+            "description": "Automatic delivery to the right channel."
+          },
+          {
+            "title": "Anti-spam",
+            "description": "Frictionless protection for users."
+          },
+          {
+            "title": "Lead scoring",
+            "description": "Automatic prioritization of contacts."
+          },
+          {
+            "title": "Dashboard",
+            "description": "Centralized lead management."
+          }
+        ],
+        "benefits": [
+          "No lost leads.",
+          "Faster response times.",
+          "Better prioritization.",
+          "Complete history.",
+          "Less manual work."
+        ],
+        "faqs": [
+          {
+            "question": "Aren't plain emails enough?",
+            "answer": "No, there's no tracking or follow-up workflow."
+          },
+          {
+            "question": "Does it integrate with a CRM?",
+            "answer": "Yes, with HubSpot, Salesforce, and others."
+          },
+          {
+            "question": "How do you prevent spam?",
+            "answer": "Using honeypots and reCAPTCHA."
+          },
+          {
+            "question": "Dynamic fields?",
+            "answer": "Yes, conditional logic."
+          }
+        ],
+        "useCases": [
+          "Clinics.",
+          "B2B services.",
+          "Businesses with high inquiry volume.",
+          "Companies with unorganized leads."
+        ]
+      },
+      "authentication": {
+        "title": "Authentication & Users",
+        "description": "Secure login and user management systems.",
+        "cta": "Add login",
+        "points": [
+          "Email or social login.",
+          "Optional 2FA.",
+          "Password recovery.",
+          "Session management.",
+          "User profiles."
+        ],
+        "heroQuestion": "Does your system have users without access control?",
+        "whyItMatters": "Without secure authentication, there are security risks and potential data loss.",
+        "factors": [
+          {
+            "title": "Login methods",
+            "description": "Email, Google, Apple, magic links."
+          },
+          {
+            "title": "Tokens",
+            "description": "JWT with secure refresh flow."
+          },
+          {
+            "title": "2FA",
+            "description": "Extra layer of security."
+          },
+          {
+            "title": "Account flows",
+            "description": "Verification and recovery."
+          },
+          {
+            "title": "Security",
+            "description": "Protection against common attacks."
+          }
+        ],
+        "benefits": [
+          "Data security.",
+          "Lower login friction.",
+          "GDPR compliance.",
+          "Scalability.",
+          "User self-service."
+        ],
+        "faqs": [
+          {
+            "question": "Auth0 or custom?",
+            "answer": "It depends on the case, usually managed services."
+          },
+          {
+            "question": "Is social login safe?",
+            "answer": "Yes, it's often safer."
+          },
+          {
+            "question": "Auth vs authorization?",
+            "answer": "Identity vs permissions."
+          },
+          {
+            "question": "GDPR?",
+            "answer": "Support for data deletion and export."
+          }
+        ],
+        "useCases": [
+          "SaaS.",
+          "Client portals.",
+          "Multi-user platforms.",
+          "Private member areas."
+        ]
+      }
+    }
+  },
+  "detail": {
+    "whyItMatters": "Why does it matter?",
+    "factorsTitle": "What do we take into consideration?",
+    "benefitsTitle": "How can it help you?",
+    "useCasesTitle": "Use cases",
+    "faqTitle": "Frequently asked questions"
+  },
+  "SpecificService": {
+    "whyItMatters": "Why does it matter?",
+    "considerations": "What do we take into consideration?",
+    "howCanHelp": "How can it help you?",
+    "useCases": "Use cases",
+    "faq": "Frequently asked questions"
+  }
+}

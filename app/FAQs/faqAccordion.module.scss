@@ -1,0 +1,57 @@
+@use "../variables.scss" as *;
+
+.faqs {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.faqItem {
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.faqHeader {
+  width: 100%;
+  background: none;
+  border: none;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 0;
+  cursor: pointer;
+  text-align: left;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+
+  &:hover {
+    color: $soft-blue-color;
+    transition: color 0.2s ease;
+  }
+}
+
+.faqIcon {
+  font-size: 1.1rem;
+  color: #444444;
+  flex-shrink: 0;
+  margin-left: 1rem;
+}
+
+.faqBody {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.3s ease;
+
+  &.open {
+    max-height: 300px;
+  }
+}
+
+.faqAnswer {
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.95rem;
+  color: #ebebeb;
+  line-height: 1.7;
+  padding-bottom: 1.25rem;
+}

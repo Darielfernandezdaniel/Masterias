@@ -1,0 +1,131 @@
+@use "../variables.scss" as *;
+
+.NavigationBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 80px;
+  background: #030506 radial-gradient(ellipse at top center, #06090e 0%, #000000 70%);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid $soft-blue-color;
+}
+
+.logo {
+  width: 220px;
+  height: 110px;
+  margin-left: 10px;
+}
+
+.buttonContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  gap: 15px;
+  margin-right: 20px;
+
+  @media (max-width: 768px) {
+    display: none;
+  }
+}
+
+.navButton {
+  color: $soft-blue-color;
+  font-weight: 900;
+  border: 2px $soft-blue-color solid;
+  padding: 17px;
+  border-radius: 20px;
+  background-color: black;
+  transition: all 0.5s ease;
+  cursor: pointer;
+  text-decoration: none;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+
+  @media(max-width: 768px){
+    width: 90%;
+    text-align: center;
+  }
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  margin-right: 20px;
+
+  @media (max-width: 768px) {
+    display: flex;
+  }
+}
+
+.line {
+  width: 35px;
+  height: 5px;
+  background-color: #37dcfc;
+  border-radius: 2px;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.mobileView {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  position: fixed;
+  top: 80px;
+  left: 0;
+  width: 100%;
+  background: #030506;
+  border-bottom: 1px solid transparent;
+  z-index: 999;
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.4s ease, padding 0.4s ease, border-color 0.4s ease;
+
+  @media (min-width: 769px) {
+    display: none;
+  }
+}
+
+.mobileViewOpen {
+  max-height: 400px;
+  padding: 1.5rem 0;
+  border-bottom-color: #37dcfc;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  top: 80px;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 998;
+
+  @media (min-width: 769px) {
+    display: none;
+  }
+}
+
+.languageButton {
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-weight: 600;
+    color: inherit;
+    transition: all 0.2s ease;
+
+    &:hover {
+        opacity: 0.7;
+    }
+}

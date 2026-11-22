@@ -1,0 +1,50 @@
+@use '../variables' as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.modal {
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 580px;
+  width: 100%;
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: white;
+  font-family: "Space Grotesk";
+}
+
+.message {
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.button {
+  background: $soft-blue-color;
+  color: rgb(0, 0, 0);
+  padding: 0.9rem 2rem;
+  border: none;
+  font-size: 18px;
+  font-weight: 900;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.5s;
+
+  &:hover {
+    scale: 1.2;
+  }
+}
