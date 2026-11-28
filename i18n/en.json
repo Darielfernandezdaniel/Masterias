@@ -1,10 +1,10 @@
 {
   "Hero": {
-    "logoAlt": "Bytes logo",
+    "logoAlt": "Masterias",
     "available": "Available for new projects",
-    "titleLine1": "I build custom web applications",
-    "titleLine2": "tailored for businesses.",
-    "subtitle": "From initial idea to production."
+    "titleLine1": "White label web development",
+    "titleLine2": "for digital agencies.",
+    "subtitle": "Expand your services with custom development, without hiring an in-house team."
   },
   "Sphere": {
     "items": {
@@ -207,7 +207,7 @@
   "Navbar": {
     "home": "Home",
     "services": "Services",
-    "blog": "Blog",
+    "blog": "Bloq",
     "contact": "Contact",
     "openMenu": "Open navigation menu"
   },
@@ -229,6 +229,7 @@
       "Frontend": "Frontend",
       "Backend": "Backend"
     },
+    
     "items": {
       "web-design": {
         "title": "Web Design & Layout",

@@ -1,37 +1,68 @@
 import type { Metadata } from "next";
-import Navbar from "../navigation-bar/navigation-bar";
 import { BytesBackground } from "../bytesBackground/bytesBackground";
 import { SphereMenu } from "../dataSphere/dataSphere";
 import { Footer } from "../footer/footer";
 
-export const metadata: Metadata = {
-  title: "Diseño y Desarrollo Web Profesional | Masterias",
-  description:
-    "Ayudo a empresas y emprendedores a vender más mediante páginas web rápidas, modernas y optimizadas para Google. Pide tu presupuesto hoy.",
-  keywords: [
-    "diseño web profesional",
-    "crear página web negocio",
-    "desarrollador web freelance",
-    "diseño páginas web en Madrid",
-    "conseguir clientes web",
-  ],
-  openGraph: {
-    title: "Diseño y Desarrollo Web Profesional | Masterias",
+const content = {
+  es: {
+    title: "Desarrollo Web Marca Blanca para Agencias | Masterias",
     description:
-      "Transformo tu idea en una web que atrae clientes y genera ventas. Mira mis trabajos.",
-    url: "https://masterias.com",
-    siteName: "Masterias",
-    type: "website",
-    images: [
-      {
-        url: "https://masterias.com/masteriasLogo.png",
-        width: 1200,
-        height: 630,
-        alt: "Logo de Masterias - Diseño y Desarrollo Web",
-      },
-    ],
+      "Desarrollo web white label para agencias de marketing. Tu agencia vende, yo desarrollo y entrego con tu marca. Hablemos de tu próximo proyecto.",
+    locale: "es_ES",
   },
-};
+  en: {
+    title: "White Label Web Development for Agencies | Masterias",
+    description:
+      "White label web development for marketing agencies. Your agency sells, I build and deliver under your brand. Let's talk about your next project.",
+    locale: "en_US",
+  },
+} as const;
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const l = locale === "en" ? "en" : "es";
+  const c = content[l];
+  const url = `https://masterias.com/${l}`;
+
+  return {
+    title: c.title,
+    description: c.description,
+    alternates: {
+      canonical: url,
+      languages: {
+        es: "https://masterias.com/es",
+        en: "https://masterias.com/en",
+        "x-default": "https://masterias.com/es",
+      },
+    },
+    openGraph: {
+      title: c.title,
+      description: c.description,
+      url,
+      siteName: "Masterias",
+      type: "website",
+      locale: c.locale,
+      images: [
+        {
+          url: "https://masterias.com/MasteriasLogo.webp",
+          width: 1200,
+          height: 630,
+          alt: "Logo de Masterias",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: c.title,
+      description: c.description,
+      images: ["https://masterias.com/MasteriasLogo.webp"],
+    },
+  };
+}
 
 export default function Home() {
   return (

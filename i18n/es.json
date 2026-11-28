@@ -1,10 +1,10 @@
 {
   "Hero": {
-    "logoAlt": "Logotipo de Bytes",
+    "logoAlt": "Masterias Logo",
     "available": "Disponible para nuevos proyectos",
-    "titleLine1": "Desarrollo aplicaciones web",
-    "titleLine2": "a medida para negocios.",
-    "subtitle": "Desde la idea inicial hasta la puesta en producción."
+    "titleLine1": "Desarrollo web en marca blanca",
+    "titleLine2": "para agencias digitales.",
+    "subtitle": "Amplía tu oferta con desarrollo a medida, sin contratar un equipo interno."
   },
   "Sphere": {
     "items": {
@@ -207,7 +207,7 @@
   "Navbar": {
     "home": "Inicio",
     "services": "Servicios",
-    "blog": "Blog",
+    "blog": "Bloq",
     "contact": "Contacto",
     "openMenu": "Abrir menú de navegación"
   },

@@ -1,112 +1,161 @@
 @use '../variables' as *;
 
-
-
 .form {
   display: flex;
   justify-content: center;
   align-items: center;
-  flex-direction: column;
-  gap: 1.25rem;
   height: 100vh;
   width: 100%;
-  background-color: black;
+  background-color: $black-color;
 }
-.formContainer{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-    width: 90%;
-    border: 1px solid $soft-blue-color;
-    border-radius: 20px;
-    gap: 18px;
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;          // antes center: los campos no ocupaban todo el ancho
+  gap: 1.25rem;
+  width: 90%;
+  max-width: 760px;
+  padding: 2.5rem;
+  background: #060606;
+  border: 1px solid rgba($soft-blue-color, 0.35);
+  border-radius: 20px;
+  box-shadow: 0 20px 60px -20px rgba($accent-cyan, 0.25);
 }
-.fieldFull {
+
+.title {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: $white-color;
+}
+
+.subtitle {
+  margin: -0.5rem 0 0.5rem;
+  font-size: 0.95rem;
+  color: $soft-blue-color;
+}
+
+.fieldFull,
+.simpleInput {
   width: 100%;
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
-  color: $soft-blue-color;
 }
+
 .fieldHalf {
-    width: 100%;
-  display: flex;
-  flex-direction: row;
-  gap: 0.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
 }
-.simpleInput {
-    width: 100%;
-}
+
 .label {
   font-family: "Space Grotesk", sans-serif;
   font-size: 0.875rem;
+  font-weight: 600;
   color: $white-color;
 }
+
+.required {
+  color: $accent-cyan;
+  margin-left: 0.25rem;
+}
+
 .input,
 .select,
 .textarea {
   width: 100%;
-  padding: 0.75rem 1rem;
+  box-sizing: border-box;
+  padding: 0.85rem 1rem;
   background: $black-color;
-  border: 1px solid transparent;
-  border-radius: 8px;
+  border: 1px solid rgba($white-color, 0.25);
+  border-radius: 12px;
   color: $white-color;
+  font-family: "Space Grotesk", sans-serif;
   font-size: 1rem;
   outline: none;
   transition: border-color 0.2s;
-  border: 1px solid $white-color;
+
   &:focus {
     border-color: $accent-cyan;
   }
+
   &::placeholder {
     color: transparent;
   }
 }
+
+.select {
+  appearance: none;
+  padding-right: 2.5rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none' stroke='%237fa8d9' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+}
+
 .textarea {
-  min-height: 150px;
+  min-height: 160px;
   resize: vertical;
 }
+
 .error {
   font-size: 0.75rem;
   color: #ff6b6b;
 }
-.button {
-  grid-column: 1 / -1;
-  width: fit-content;
-  padding: 0.75rem 1.5rem;
-  background: $accent-cyan;
-  color: $black-color;
-  border: none;
-  border-radius: 20px;
-  font-size: 1rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition:  transform 0.2s ease;
-  &:disabled {
-    cursor: not-allowed;
-  }
-  &:hover:not(:disabled) {
-     transform: scale(1.05);
-  }
+
+// Barra de progreso + contador en la misma fila
+.counterRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
 }
+
 .progressBar {
-  width: 100%;
+  flex: 1;
   height: 3px;
   background: rgba($white-color, 0.1);
   border-radius: 999px;
   overflow: hidden;
 }
+
 .progressFill {
   height: 100%;
   background: $accent-cyan;
   border-radius: 999px;
   transition: width 0.2s ease;
 }
+
 .charCount {
   font-size: 0.75rem;
   color: rgba($white-color, 0.4);
-  text-align: right;
-  display: block;
+  white-space: nowrap;
+}
+
+.button {
+  align-self: flex-end;          // botón a la derecha
+  width: fit-content;
+  padding: 0.85rem 1.75rem;
+  background: $accent-cyan;
+  color: $black-color;
+  border: none;
+  border-radius: 999px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+
+  &:disabled {
+    cursor: not-allowed;
+  }
+
+  &:hover:not(:disabled) {
+    transform: scale(1.05);
+  }
 }

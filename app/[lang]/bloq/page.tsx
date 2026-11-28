@@ -1,24 +1,17 @@
 import { Metadata } from "next";
 import { BubbleArticles } from "./Bloq";
 
-
 const content = {
   es: {
-    title: "Bitácora | Notas Técnicas y Ensayos de Desarrollo - Masterias",
+    title: "Blog de Desarrollo Web y Software para Agencias | Masterias",
     description:
-      "Explora artículos recientes, notas técnicas y aprendizajes sobre desarrollo de software y tecnología desde la trinchera en Masterias.",
-    ogDescription:
-      "Explora artículos recientes, notas técnicas y aprendizajes sobre desarrollo de software y tecnología.",
-    keywords: ["desarrollo web", "programación", "notas técnicas", "ensayos de tecnología", "blog de software", "Masterias"],
+      "Descubre estrategias de desarrollo web, arquitectura de software, outsourcing tecnológico y soluciones White Label para agencias digitales y empresas.",
     locale: "es_ES",
   },
   en: {
-    title: "Logbook | Technical Notes and Development Essays - Masterias",
+    title: "Web Development & Software Engineering Blog | Masterias",
     description:
-      "Explore recent articles, technical notes and lessons on software development and technology from the trenches at Masterias.",
-    ogDescription:
-      "Explore recent articles, technical notes and lessons on software development and technology.",
-    keywords: ["web development", "programming", "technical notes", "technology essays", "software blog", "Masterias"],
+      "Explore web development, software architecture, technology outsourcing and white label solutions for digital agencies and businesses.",
     locale: "en_US",
   },
 } as const;
@@ -29,14 +22,17 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
+
   const l = locale === "en" ? "en" : "es";
   const c = content[l];
+
   const url = `https://masterias.com/${l}/bloq`;
 
   return {
     title: c.title,
+
     description: c.description,
-    keywords: [...c.keywords],
+
     alternates: {
       canonical: url,
       languages: {
@@ -45,27 +41,38 @@ export async function generateMetadata({
         "x-default": "https://masterias.com/es/bloq",
       },
     },
+
     openGraph: {
       title: c.title,
-      description: c.ogDescription,
+      description: c.description,
       url,
       siteName: "Masterias",
       type: "website",
       locale: c.locale,
       images: [
         {
-          url: "https://masterias.com/masteriasLogo.png",
-          width: 1250,
-          height: 618,
-          alt: "Logo de Masterias",
+          url: "https://masterias.com/MasteriasLogo.webp",
+          width: 1200,
+          height: 630,
+          alt: "Masterias - Desarrollo Web, Software y Tecnología White Label",
         },
       ],
     },
+
     twitter: {
       card: "summary_large_image",
       title: c.title,
-      description: c.ogDescription,
-      images: ["https://masterias.com/masteriasLogo.png"],
+      description: c.description,
+      images: ["https://masterias.com/MasteriasLogo.webp"],
+    },
+
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+      },
     },
   };
 }

@@ -3,6 +3,7 @@ import fs from 'fs'
 import path from 'path'
 import { services } from '@/app/utils/services/ourServices'
 
+export const dynamic = "force-static";
 const API_URL = process.env.NEXT_PUBLIC_API_URL
 
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

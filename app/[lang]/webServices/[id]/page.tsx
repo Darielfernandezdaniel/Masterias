@@ -54,7 +54,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       locale: lang === "en" ? "en_US" : "es_ES",
       images: [
         {
-          url: "https://masterias.com/masteriasLogo.png",
+          url: "https://masterias.com/MasteriasLogo.webp",
           width: 1250,
           height: 618,
           alt: cleanTitle,

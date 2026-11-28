@@ -1,13 +1,8 @@
 @use "../variables.scss" as *;
 
-body {
-  background-color: $black-color;
-  font-family: var(--font-geist-sans), sans-serif;
-  width: 100%;
-}
-
 // Layout
 .section {
+  background-color: #000;
   width: 100%;
   padding: 0 0.5rem;
   display: flex;

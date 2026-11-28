@@ -14,7 +14,7 @@ export function Footer() {
             <a className={styles.personalLinks} href="https://www.linkedin.com/in/dariel-fernandez-003618288/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
       </div>
-      <div className={styles.rightReserved}>© 2026 Masterias Corp. All Rights Reserved.</div>
+      <div className={styles.rightReserved}>© 2026 Masterias. All Rights Reserved.</div>
     </footer>
   );
 }

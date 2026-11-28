@@ -23,29 +23,32 @@ async function getArticle(slug: string): Promise<Article | null> {
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ slug: string }>;
+  params: Promise<{ locale: string; slug: string }>;
 }): Promise<Metadata> {
-  const { slug } = await params;
+  const { locale, slug } = await params;
+  const l = locale === "en" ? "en" : "es";
   const article = await getArticle(slug);
 
   if (!article) {
     return { title: "Article not found | Masterias" };
   }
 
-  const dynamicTitle = `${article.title} | Masterias Blog`;
+  const title = `${article.title} | Masterias Blog`;
+  const url = `https://masterias.com/${l}/bloq/${slug}`;
 
   return {
-    title: dynamicTitle,
-    description: `${article.shortDescription} | Technology Consulting in Madrid`,
+    title,
+    description: article.shortDescription,
     alternates: {
-      canonical: `https://masterias.com/bloq/${slug}`,
+      canonical: url,
     },
     openGraph: {
-      title: dynamicTitle,
+      title,
       description: article.shortDescription,
-      url: `https://masterias.com/bloq/${slug}`,
+      url,
+      siteName: "Masterias",
       type: "article",
-      locale: "en_US",
+      locale: l === "en" ? "en_US" : "es_ES",
       images: [
         {
           url: "https://masterias.com/masteriasLogo.webp",
@@ -54,6 +57,12 @@ export async function generateMetadata({
           alt: article.title,
         },
       ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description: article.shortDescription,
+      images: ["https://masterias.com/masteriasLogo.webp"],
     },
   };
 }
