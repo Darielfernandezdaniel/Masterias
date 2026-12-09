@@ -5,12 +5,14 @@ import { services } from '@/app/utils/services/ourServices'
 
 export const dynamic = "force-static";
 const API_URL = process.env.NEXT_PUBLIC_API_URL
+const SITE_URL = 'https://masterias.com'
+const LANGS = ['es', 'en']
 
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 // 1. FUNCIÓN QUE RASTREA RUTAS ESTÁTICAS
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 function getStaticRoutes(): string[] {
-  const appDir = path.join(process.cwd(), 'app')
+  const langDir = path.join(process.cwd(), 'app', '[lang]')
 
   function scanDir(dir: string, base = ''): string[] {
     const routes: string[] = []
@@ -34,7 +36,8 @@ function getStaticRoutes(): string[] {
     return routes
   }
 
-  return ['', ...scanDir(appDir)]
+  if (!fs.existsSync(langDir)) return ['']
+  return ['', ...scanDir(langDir)]
 }
 
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -67,30 +70,36 @@ async function getAllArticles() {
 // ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
-  const staticRoutes: MetadataRoute.Sitemap = getStaticRoutes().map(route => ({
-    url: `${API_URL}${route}`,
-    lastModified: new Date(),
-    changeFrequency: 'monthly',
-    priority: route === '' ? 1 : 0.8,
-  }))
-
+  const routes = getStaticRoutes()
   const articles = await getAllArticles()
-  const articleRoutes: MetadataRoute.Sitemap = articles.map((article: any) => ({
-    url: `${API_URL}/bloq/${article.slug}`,
-    lastModified: new Date(article.updatedAt ?? article.createdAt),
-    changeFrequency: 'weekly' as const,
-    priority: 0.7,
-  }))
+  const allServices = [...services.Frontend, ...services.Backend]
 
-  const serviceRoutes: MetadataRoute.Sitemap = [
-    ...services.Frontend,
-    ...services.Backend
-  ].map((service) => ({
-    url: `${API_URL}/webServices/${service.id}`,
-    lastModified: new Date(),
-    changeFrequency: 'monthly' as const,
-    priority: 0.8,
-  }))
+  const staticRoutes: MetadataRoute.Sitemap = LANGS.flatMap(lang =>
+    routes.map(route => ({
+      url: `${SITE_URL}/${lang}${route}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: route === '' ? 1 : 0.8,
+    }))
+  )
+
+  const articleRoutes: MetadataRoute.Sitemap = LANGS.flatMap(lang =>
+    articles.map((article: any) => ({
+      url: `${SITE_URL}/${lang}/bloq/${article.slug}`,
+      lastModified: new Date(article.updatedAt ?? article.createdAt),
+      changeFrequency: 'weekly' as const,
+      priority: 0.7,
+    }))
+  )
+
+  const serviceRoutes: MetadataRoute.Sitemap = LANGS.flatMap(lang =>
+    allServices.map((service) => ({
+      url: `${SITE_URL}/${lang}/webServices/${service.id}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    }))
+  )
 
   return [...staticRoutes, ...articleRoutes, ...serviceRoutes]
 }

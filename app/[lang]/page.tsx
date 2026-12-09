@@ -2,6 +2,11 @@ import type { Metadata } from "next";
 import { BytesBackground } from "../bytesBackground/bytesBackground";
 import { SphereMenu } from "../dataSphere/dataSphere";
 import { Footer } from "../footer/footer";
+import ProblemSection from "../problemSolving/problemSection";
+import SolutionSection from "../solutionSection/solutionSection";
+import ServicesSection from "../BuildProject/ServicesSection";
+import PartnershipSection from "../PartnershipSection/PartnershipSection";
+import WhatsAppButton from "../Whatsapp/Whatsapp";
 
 const content = {
   es: {
@@ -69,8 +74,15 @@ export default function Home() {
     <>
       <main>
         <BytesBackground />
-        <SphereMenu />
+        <div className ="asd">
+        <ProblemSection/>
+        <SolutionSection/>
+        <ServicesSection/>
+        <PartnershipSection/>
+        <SphereMenu/>
         <Footer />
+        <WhatsAppButton/>
+        </div>
       </main>
     </>
   );

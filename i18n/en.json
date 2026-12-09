@@ -209,7 +209,8 @@
     "services": "Services",
     "blog": "Bloq",
     "contact": "Contact",
-    "openMenu": "Open navigation menu"
+    "openMenu": "Open navigation menu",
+    "pricing": "Prices"
   },
   "ContactValidation": {
     "nameMin": "Name must be at least 2 characters",
@@ -1184,5 +1185,359 @@
     "howCanHelp": "How can it help you?",
     "useCases": "Use cases",
     "faq": "Frequently asked questions"
+  },
+  "Pricing": {
+  "common": {
+    "description": "Per project · Scope defined upfront",
+    "startPartnership": "Start a Partnership",
+    "discussProject": "Discuss Your Project"
+  },
+"websites": {
+  "technology": "WordPress",
+  "title": "Websites",
+  "subtitle": "I need a website",
+  "plans": {
+    "landing": {
+      "title": "Express Landing Page",
+      "price": "450 € – 550 €",
+      "features": [
+        "1 long page built from a final Figma design",
+        "Responsive design",
+        "Contact form",
+        "Analytics & pixel integration",
+        "Basic speed optimisation"
+      ],
+      "delivery": "Delivered in 3–4 working days.",
+      "note": "- Up to 2 revision rounds.\n- Design not included (final Figma design or reference website required).\n- Text and images quoted separately if not provided by the client.\n- Hosting, domain and maintenance charged separately.\n- Basic SEO included.\n- Spanish and English available at an additional cost.\n- 30-day technical warranty for development-related errors.\n- Additional technical support billed hourly."
+    },
+    "corporateBase": {
+      "title": "Corporate Website Base",
+      "price": "900 € – 1.200 €",
+      "features": [
+        "Up to 5–6 sections (Home, Services, About, Blog, Contact)",
+        "Self-manageable content",
+        "GDPR compliance (cookies & legal texts)",
+        "Initial technical SEO"
+      ],
+      "delivery": "Delivered in 5–7 working days.",
+      "note": "- Up to 2 revision rounds.\n- Design not included (final Figma design or reference website required).\n- Text and images quoted separately if not provided by the client.\n- Hosting, domain and maintenance charged separately.\n- Basic SEO included.\n- Additional languages quoted separately.\n- 30-day technical warranty for development-related errors.\n- Additional technical support billed hourly."
+    },
+    "corporatePlus": {
+      "title": "Corporate Website Plus",
+      "price": "1.500 € – 1.900 €",
+      "features": [
+        "Up to 10 pages",
+        "Blog and custom post types",
+        "Multi-language (up to 2 languages)",
+        "GDPR compliance (cookies & legal texts)",
+        "Advanced technical SEO"
+      ],
+      "delivery": "Delivered in 8–10 working days.",
+      "note": "- Revision rounds agreed according to project scope.\n- Design not included (final Figma design or reference website required).\n- Text and images quoted separately if not provided by the client.\n- Hosting, domain and maintenance charged separately.\n- Basic SEO included.\n- Spanish and English included.\n- 30-day technical warranty for development-related errors.\n- Additional technical support billed hourly."
+    },
+    "custom": {
+      "title": "Custom WordPress",
+      "price": "From 2.500 €",
+      "features": [
+        "Custom theme built from your Figma design",
+        "Custom features and complex post types",
+        "Integrations with external tools (CRM, APIs)",
+        "Technical SEO and GDPR compliance"
+      ],
+      "delivery": "Timeline agreed after scoping.",
+      "note": "- Revision rounds agreed according to project scope.\n- Design not included.\n- Text and images quoted separately if not provided by the client.\n- Hosting, domain and maintenance charged separately.\n- Spanish and English included.\n- 30-day technical warranty for development-related errors.\n- 1 month of free technical support after delivery. Additional support billed hourly."
+    }
   }
+},
+  "stores": {
+    "technology": "WooCommerce / Shopify",
+    "title": "Online Stores",
+    "subtitle": "I need an online store ready to sell",
+    "plans": {
+      "ready": {
+        "title": "Ready-to-Sell Online Store",
+        "price": "1.400 € – 1.900 €",
+        "features": [
+          "Base theme setup",
+          "Up to 20 initial products uploaded",
+          "Payment gateway (Stripe, PayPal, Redsys)",
+          "Shipping and tax rules"
+        ],
+        "delivery": "Delivered in 7–10 working days.",
+        "note": "- Includes initial upload of up to 20 products.\n- Client must provide complete product information, descriptions, prices, images and technical specifications, ready for upload.\n- Additional products quoted separately.\n- Hosting, domain and maintenance not included.\n- External platform subscriptions, plugins and payment processing fees not included."
+      },
+      "standard": {
+        "title": "Standard Online Store",
+        "price": "2.200 € – 2.800 €",
+        "features": [
+          "Up to 100 initial products uploaded",
+          "Custom design on top of the base theme",
+          "Payment gateway (Stripe, PayPal, Redsys)",
+          "Shipping and tax rules",
+          "GDPR compliance (cookies & legal texts)"
+        ],
+        "delivery": "Delivered in 10–12 working days.",
+        "note": "- Includes initial upload of up to 100 products.\n- Client must provide complete product information, descriptions, prices, images and technical specifications, ready for upload.\n- Additional products quoted separately.\n- Hosting, domain and maintenance not included.\n- External platform subscriptions, plugins and payment processing fees not included."
+      },
+      "advanced": {
+        "title": "Advanced Online Store",
+        "price": "3.200 € – 4.000 €",
+        "features": [
+          "Large catalogs with automatic product import",
+          "One ERP or marketplace integration",
+          "Multi-language store",
+          "Technical SEO built into the design"
+        ],
+        "delivery": "Delivered in 3–4 weeks.",
+        "note": "- Client must provide the complete product catalog, including descriptions, prices, images and technical specifications, in a structured format ready for import.\n- Data cleaning, restructuring and additional imports quoted separately.\n- Hosting, domain and maintenance not included.\n- External platform subscriptions, plugins and payment processing fees not included."
+      },
+      "b2b": {
+        "title": "B2B / Custom Store",
+        "price": "From 4.500 €",
+        "features": [
+          "Customer-specific pricing",
+          "Private catalog",
+          "Recurring orders",
+          "Full sync with your management system"
+        ],
+        "delivery": "Timeline agreed after scoping.",
+        "note": "- Product catalog requirements and migration scope agreed according to the project.\n- Client must provide product information, descriptions, prices, images and technical specifications.\n- Data preparation and catalog migration quoted separately.\n- Hosting, domain and maintenance not included.\n- External platform subscriptions, plugins and payment processing fees not included."
+      }
+    }
+  },
+  "api": {
+    "technology": "Node.js",
+    "title": "APIs & Integrations",
+    "subtitle": "I need an API or an integration",
+    "plans": {
+      "backend": {
+        "title": "API / Backend or Integration",
+        "price": "900 € – 3.500 €",
+        "features": [
+          "Secure REST API",
+          "Database connection or integration with an external gateway/CRM (e.g. Stripe, HubSpot)",
+          "Endpoint documentation"
+        ],
+        "delivery": "Variable timeline depending on project scope.",
+        "note": "- Final pricing depends on complexity, number of endpoints and required functionality.\n- Includes one external integration; additional integrations quoted separately.\n- Client must provide credentials, access permissions and documentation for external services.\n- Third-party services, licenses and API fees are not included.\n- Frontend development and user interfaces are not included.\n- Changes in project scope and additional functionality quoted separately.\n- Delivery times may vary depending on complexity and third-party service availability.\n- 30-day technical warranty for errors directly related to the delivered development.\n- Hosting, infrastructure and maintenance not included."
+      }
+    }
+  },
+"apps": {
+  "technology": "React / Angular / Node.js",
+  "title": "Custom Apps & MVPs",
+  "subtitle": "I need a custom app, SaaS or MVP",
+  "plans": {
+    "mvp": {
+      "title": "MVP / Functional Prototype",
+      "price": "2,500 € – 6,000 €",
+"features": [
+  "Backend and frontend architecture tailored to project requirements",
+  "Responsive user interface and custom component development",
+  "User authentication, registration, role and permission management",
+  "Database design, integration and data modeling",
+  "Custom features, modules and business logic development",
+  "Admin dashboards and content or data management",
+  "API and third-party service integrations according to project needs",
+  "Functional testing and production deployment"
+],
+      "delivery": "Variable timeline depending on project scope.",
+      "note": "- Final pricing depends on the complexity and agreed functionality.\n- UI/UX design is not included; an approved design is required or quoted separately.\n- Client must provide the required content, specifications and resources.\n- Complex third-party integrations quoted separately.\n- External services, licenses and subscriptions not included.\n- Hosting, infrastructure and maintenance not included.\n- New features or changes in project scope quoted separately.\n- 30-day technical warranty for errors directly related to the delivered development.\n- Ongoing support and maintenance quoted separately."
+    }
+  }
+},
+"hours": {
+  "technology": "DEVELOPMENT HOURS",
+  "title": "Hour Packs",
+  "subtitle": "Flexible development hours for your projects",
+  "priceNote": "Total price · VAT not included",
+  "hoursLabel": "Hours included:",
+  "rateLabel": "Hourly rate:",
+  "validityLabel": "Validity:",
+  "footer": "Flexible development support.",
+  "cta": "Choose This Pack",
+  "conditionsTitle": "Service Conditions",
+  "conditions": "- Hours can be used for development, maintenance, bug fixes, improvements and new features.\n- Each task is estimated and communicated before work begins.\n- Analysis, testing, debugging and project-related meetings also count towards the allocated hours.\n- Hours must be used within each pack's validity period; unused hours expire when that period ends.\n- Hours are personal and cannot be transferred to other clients or projects.\n- Work exceeding the available hours requires approval of an additional quote.\n- Third-party licenses, subscriptions and external services are not included.\n- Hours are deducted based on the actual time spent on each task.\n- Work is scheduled according to availability; purchasing a pack does not guarantee immediate or 24/7 support.",
+  "packs": {
+    "micro": {
+      "name": "Micro / Urgent Pack",
+      "hours": "10 hours",
+      "rate": "45 €/h",
+      "total": "450 €",
+      "validity": "1 month"
+    },
+    "base": {
+      "name": "Base Pack",
+      "hours": "20 hours",
+      "rate": "40 €/h",
+      "total": "800 €",
+      "validity": "2 months"
+    },
+    "pro": {
+      "name": "Professional Pack",
+      "hours": "40 hours",
+      "rate": "38 €/h",
+      "total": "1.520 €",
+      "validity": "3 months"
+    },
+    "agency": {
+      "name": "Agency / Scale Pack",
+      "hours": "60 hours",
+      "rate": "35 €/h",
+      "total": "2.100 €",
+      "validity": "3 months"
+    }
+  }
+}
+  },
+  "PartnershipSection": {
+    "eyebrow": "07 / OUR PARTNERSHIP MODEL",
+    "title": "How white-label works with Masterias.",
+    "steps": {
+      "relationship": {
+        "label": "Your relationship",
+        "title": "You own the client",
+        "description": "You sell, invoice and manage the relationship. We never appear in front of them."
+      },
+      "engineering": {
+        "label": "Our engineering",
+        "title": "We own the build",
+        "description": "Our team designs, develops and tests to your standards and brand guidelines."
+      },
+      "brand": {
+        "label": "Your brand",
+        "title": "You deliver the result",
+        "description": "Final product, documentation and support are handed over under your name."
+      }
+    }
+  },
+   "PricingHero": {
+    "eyebrow": "WHITE-LABEL TECHNOLOGY PACKAGES",
+    "title": "Masterias Pricing",
+    "description": "A website, an online store or a custom product. Find the right starting point for your next project — delivered under your brand.",
+    "badge": "Confidential · White-label · Scalable",
+    "navLabel": "Pricing packages",
+    "links": {
+      "websites": "Websites",
+      "onlineStores": "Online stores",
+      "customApps": "Custom apps & MVPs",
+      "apisRescue": "APIs & rescue",
+      "customPackage": "Custom package"
+    }
+  },
+  "ProblemSection": {
+    "eyebrow": "01 / THE PROBLEM",
+    "title": "You don’t need to hire an in-house tech team.",
+    "description": "Recruiting developers is slow, expensive and risky. Clients ask for apps, platforms and integrations you can't always deliver — and every 'no' is revenue left on the table.",
+    "problems": {
+      "hiring": {
+        "title": "Hiring is slow",
+        "description": "Months to find, onboard and retain senior technical talent."
+      },
+      "costs": {
+        "title": "Fixed costs grow",
+        "description": "Salaries stay on the books even when project demand drops."
+      },
+      "opportunities": {
+        "title": "Opportunities slip",
+        "description": "Projects outside your current skills go to competitors."
+      }
+    }
+  },
+  "SolutionSection": {
+    "eyebrow": "02 / THE SOLUTION",
+    "title": {
+      "first": "Masterias builds.",
+      "second": "You deliver."
+    },
+    "subtitle": "Under your own brand.",
+    "description": "We act as your invisible technical department. Your client sees your agency, your process and your name. We provide the engineering behind it.",
+    "features": {
+      "whiteLabel": {
+        "title": "Fully white-label",
+        "description": "No Masterias branding, ever. Code, docs and handover carry your identity."
+      },
+      "scalability": {
+        "title": "Scalable capacity",
+        "description": "Scale up for large projects, scale down between them — no structural cost."
+      },
+      "confidentiality": {
+        "title": "Strict confidentiality",
+        "description": "NDAs by default. We never contact your clients directly."
+      }
+    }
+  },
+  "CustomPackageArea": {
+  "label": "CUSTOM PACKAGE",
+  "title": "Your project. Your combination.",
+  "description": "Combine the packages you need, or scope a project that doesn't fit a pack: a website with a blog, SQL database, pagination, contact form, SEO and translation.",
+  "price": "Reference starting point: 2,500 €",
+  "priceNote": "Indicative reference only, not a binding minimum.",
+  "details": "Fixed quote after a call. We agree the scope in writing and send a closed quote. Anything outside that scope is quoted separately.",
+  "primaryButton": "Start a Partnership",
+  "secondaryButton": "Discuss Your Project"
+},
+"ContactPlans": {
+  "plan": "Plan of interest",
+  "selectPlan": "Select a plan",
+  "optional": "optional",
+  "planGroups": {
+    "wordpress": "WordPress",
+    "stores": "Online stores (WooCommerce / Shopify)",
+    "api": "APIs and integrations (Node.js)",
+    "apps": "Custom applications and MVPs (React / Angular / Node.js)",
+    "hours": "Development hour packs"
+  },
+  "plans": {
+    "landingExpress": { "name": "Express Landing Page", "price": "€450 – €550" },
+    "corporateBase": { "name": "Corporate Website Base", "price": "€900 – €1,200" },
+    "corporatePlus": { "name": "Corporate Website Plus", "price": "€1,500 – €1,900" },
+    "wpCustom": { "name": "Custom WordPress", "price": "From €2,500" },
+    "storeReady": { "name": "Ready-to-Sell Online Store", "price": "€1,400 – €1,900" },
+    "storeStandard": { "name": "Standard Online Store", "price": "€2,200 – €2,800" },
+    "storeAdvanced": { "name": "Advanced Online Store", "price": "€3,200 – €4,000" },
+    "storeB2B": { "name": "B2B / Custom Store", "price": "From €4,500" },
+    "apiBackend": { "name": "API / Backend or Integration", "price": "€900 – €3,500" },
+    "mvp": { "name": "MVP / Functional Prototype", "price": "€2,500 – €6,000" },
+    "hoursMicro": { "name": "Micro / Urgent Pack", "price": "€450" },
+    "hoursBase": { "name": "Base Pack", "price": "€800" },
+    "hoursPro": { "name": "Professional Pack", "price": "€1,520" },
+    "hoursAgency": { "name": "Agency / Scale Pack", "price": "€2,100" },
+    "hoursCustom": { "name": "Custom Package", "price": "Reference price: €2,500" }
+  }
+},
+"ServicesSection": {
+  "eyebrow": "03 / SERVICES",
+  "title": "What we can build for you.",
+  "code": {
+    "vision": "your vision",
+    "engineering": "our engineering"
+  },
+  "items": {
+    "web": {
+      "title": "Web platforms",
+      "description": "Custom web apps, portals, dashboards and SaaS products."
+    },
+    "mobile": {
+      "title": "Mobile apps",
+      "description": "iOS and Android apps built for performance and scale."
+    },
+    "ecommerce": {
+      "title": "E-commerce",
+      "description": "Stores, marketplaces and payment flows tailored to the business."
+    },
+    "ai": {
+      "title": "AI solutions",
+      "description": "Assistants, automations and AI features integrated into products."
+    },
+    "integrations": {
+      "title": "Integrations & automation",
+      "description": "APIs, CRMs, ERPs and workflows connected end to end."
+    },
+    "cloud": {
+      "title": "Cloud & maintenance",
+      "description": "Hosting, monitoring, security and long-term support."
+    }
+  }
+}
 }

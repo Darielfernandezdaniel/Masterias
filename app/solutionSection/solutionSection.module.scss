@@ -1,0 +1,52 @@
+.title {
+  --title-size: 64px;
+}
+
+.line {
+  display: block;
+}
+
+.accent {
+  color: var(--color-accent);
+}
+
+.subtitle {
+  margin-top: 12px;
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--color-text-secondary);
+}
+
+.text {
+  width:100%;
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+}
+
+.features {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 28px;
+}
+
+.feature {
+  padding-top: 22px;
+  border-top: 1px solid var(--color-border);
+}
+
+.icon {
+  display: block;
+  margin-bottom: 22px;
+}
+
+.featureTitle {
+  margin-bottom: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-text-primary);
+}

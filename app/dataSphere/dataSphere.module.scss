@@ -2,7 +2,7 @@
 
 // Layout
 .section {
-  background-color: #000;
+  background-color: var(--color-bg-primary);
   width: 100%;
   padding: 0 0.5rem;
   display: flex;

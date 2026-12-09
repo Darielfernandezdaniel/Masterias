@@ -43,6 +43,10 @@ export default function Navbar() {
                         {t("services")}
                     </Link>
 
+                    <Link href="/pricing" className={styles.navButton} prefetch={false}>
+                        {t("pricing")}
+                    </Link>
+
                     <Link href="/bloq" className={styles.navButton} prefetch={false}>
                         {t("blog")}
                     </Link>
@@ -86,6 +90,14 @@ export default function Navbar() {
                         onClick={() => setMobileNavbar(false)}
                     >
                         {t("services")}
+                    </Link>
+                    <Link
+                        href="/pricing"
+                        className={styles.navButton}
+                        prefetch={false}
+                        onClick={() => setMobileNavbar(false)}
+                    >
+                        {t("pricing")}
                     </Link>
 
                     <Link

@@ -1,5 +1,7 @@
-'use client'
+'use client';
 
+import { useEffect, useRef } from 'react';
+import { useSearchParams } from 'next/navigation';
 import { useContactForm } from '../Hooks/useContactForm';
 import styles from './ContactForm.module.scss';
 import { SuccessModal } from '../modal/modal';
@@ -33,18 +35,83 @@ const services = [
   { value: 'Legacy & Spreadsheet Migration', key: 'migration' },
 ];
 
+const planGroups = [
+  {
+    key: 'wordpress',
+    plans: [
+      { value: 'websitesLanding', key: 'landingExpress' },
+      { value: 'websitesCorporateBase', key: 'corporateBase' },
+      { value: 'websitesCorporatePlus', key: 'corporatePlus' },
+      { value: 'websitesCustom', key: 'wpCustom' },
+    ],
+  },
+  {
+    key: 'stores',
+    plans: [
+      { value: 'storesReady', key: 'storeReady' },
+      { value: 'storesStandard', key: 'storeStandard' },
+      { value: 'storesAdvanced', key: 'storeAdvanced' },
+      { value: 'storesB2b', key: 'storeB2B' },
+    ],
+  },
+  {
+    key: 'api',
+    plans: [{ value: 'apiBackend', key: 'apiBackend' }],
+  },
+  {
+    key: 'apps',
+    plans: [{ value: 'customAppsMvp', key: 'mvp' }],
+  },
+  {
+    key: 'hours',
+    plans: [
+      { value: 'hoursMicro', key: 'hoursMicro' },
+      { value: 'hoursBase', key: 'hoursBase' },
+      { value: 'hoursPro', key: 'hoursPro' },
+      { value: 'hoursAgency', key: 'hoursAgency' },
+      { value: 'customPackage', key: 'hoursCustom' },
+    ],
+  },
+];
+
+const validPlans = new Set(
+  planGroups.flatMap((g) => g.plans.map((p) => p.value))
+);
+
 export function ContactForm() {
   const t = useTranslations('ContactForm');
+  const tp = useTranslations('ContactPlans');
+  const planParam = useSearchParams().get('plan');
 
-  const { register, handleSubmit, onSubmit, errors, isSubmitting, setHoneypot, messageLength, setMessageLength, formStatus, resetStatus } = useContactForm();
-  
+  const {
+    register,
+    handleSubmit,
+    onSubmit,
+    errors,
+    isSubmitting,
+    setHoneypot,
+    messageLength,
+    setMessageLength,
+    formStatus,
+    resetStatus,
+  } = useContactForm();
+
+  const selectRef = useRef<HTMLSelectElement | null>(null);
+  const { ref: registerRef, ...registerRest } = register('plan');
+
+  useEffect(() => {
+    if (!planParam || !selectRef.current || !validPlans.has(planParam)) return;
+    selectRef.current.value = planParam;
+    selectRef.current.dispatchEvent(new Event('change', { bubbles: true }));
+  }, [planParam]);
+
   return (
     <>
-      <form 
-        className={styles.form} 
-        onSubmit={handleSubmit(onSubmit, (err) => console.log("Errores de validación:", err))}
+      <form
+        className={styles.form}
+        onSubmit={handleSubmit(onSubmit, (err) => console.log('Errores de validación:', err))}
       >
-        <div className={styles.formContainer}>    
+        <div className={styles.formContainer}>
           <div className={styles.fieldHalf}>
             <div className={styles.simpleInput}>
               <label className={styles.label} htmlFor="nombre">{t('name')}</label>
@@ -65,7 +132,34 @@ export function ContactForm() {
           </div>
 
           <div className={styles.fieldFull}>
-            <label className={styles.label} htmlFor="servicio">{t('subject')}</label>
+            <label className={styles.label} htmlFor="plan">{tp('plan')}</label>
+            <select
+              id="plan"
+              className={styles.select}
+              {...registerRest}
+              ref={(el) => {
+                registerRef(el);
+                selectRef.current = el;
+              }}
+            >
+              <option value="">{tp('selectPlan')}</option>
+              {planGroups.map((g) => (
+                <optgroup key={g.key} label={tp(`planGroups.${g.key}`)}>
+                  {g.plans.map((p) => (
+                    <option key={p.value} value={p.value}>
+                      {tp(`plans.${p.key}.name`)} — {tp(`plans.${p.key}.price`)}
+                    </option>
+                  ))}
+                </optgroup>
+              ))}
+            </select>
+            {errors.plan && <span className={styles.error}>{errors.plan.message}</span>}
+          </div>
+
+          <div className={styles.fieldFull}>
+            <label className={styles.label} htmlFor="servicio">
+              {t('subject')} <span>({tp('optional')})</span>
+            </label>
             <select id="servicio" className={styles.select} {...register('servicio')}>
               <option value="">{t('selectService')}</option>
               {services.map((s) => (

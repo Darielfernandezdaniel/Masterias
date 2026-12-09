@@ -209,7 +209,8 @@
     "services": "Servicios",
     "blog": "Bloq",
     "contact": "Contacto",
-    "openMenu": "Abrir menú de navegación"
+    "openMenu": "Abrir menú de navegación",
+    "pricing": "Precios"
   },
   "ContactValidation": {
     "nameMin": "El nombre debe tener al menos 2 caracteres",
@@ -1183,5 +1184,360 @@
     "howCanHelp": "¿Cómo puede ayudarte?",
     "useCases": "Casos de uso",
     "faq": "Preguntas frecuentes"
+  },
+  "Pricing": {
+    "common": {
+      "description": "Por proyecto · Alcance definido de antemano",
+      "startPartnership": "Iniciar una colaboración",
+      "discussProject": "Hablemos de tu proyecto"
+    },
+"websites": {
+  "technology": "WordPress",
+  "title": "Páginas web",
+  "subtitle": "Necesito una página web",
+  "plans": {
+    "landing": {
+      "title": "Landing Page Express",
+      "price": "450 € – 550 €",
+      "features": [
+        "1 página larga desarrollada a partir de un diseño final de Figma",
+        "Diseño responsive",
+        "Formulario de contacto",
+        "Integración de Analytics y píxeles de seguimiento",
+        "Optimización básica de velocidad"
+      ],
+      "delivery": "Entrega en 3–4 días laborables.",
+      "note": "- Hasta 2 rondas de revisiones.\n- No incluye diseño (se requiere diseño final de Figma o web de referencia).\n- Textos e imágenes se presupuestan aparte si no los aporta el cliente.\n- Hosting, dominio y mantenimiento se cobran por separado.\n- SEO básico incluido.\n- Español e inglés disponibles con coste adicional.\n- Garantía técnica de 30 días para errores relacionados con el desarrollo.\n- Soporte técnico adicional facturado por horas."
+    },
+    "corporateBase": {
+      "title": "Web Corporativa Base",
+      "price": "900 € – 1.200 €",
+      "features": [
+        "Hasta 5–6 secciones (Inicio, Servicios, Nosotros, Blog y Contacto)",
+        "Contenido autogestionable",
+        "Cumplimiento RGPD (cookies y textos legales)",
+        "SEO técnico inicial"
+      ],
+      "delivery": "Entrega en 5–7 días laborables.",
+      "note": "- Hasta 2 rondas de revisiones.\n- No incluye diseño (se requiere diseño final de Figma o web de referencia).\n- Textos e imágenes se presupuestan aparte si no los aporta el cliente.\n- Hosting, dominio y mantenimiento se cobran por separado.\n- SEO básico incluido.\n- Idiomas adicionales presupuestados aparte.\n- Garantía técnica de 30 días para errores relacionados con el desarrollo.\n- Soporte técnico adicional facturado por horas."
+    },
+    "corporatePlus": {
+      "title": "Web Corporativa Plus",
+      "price": "1.500 € – 1.900 €",
+      "features": [
+        "Hasta 10 páginas",
+        "Blog y tipos de contenido personalizados",
+        "Multilenguaje (hasta 2 idiomas)",
+        "Cumplimiento RGPD (cookies y textos legales)",
+        "SEO técnico avanzado"
+      ],
+      "delivery": "Entrega en 8–10 días laborables.",
+      "note": "- Revisiones acordadas según el alcance del proyecto.\n- No incluye diseño (se requiere diseño final de Figma o web de referencia).\n- Textos e imágenes se presupuestan aparte si no los aporta el cliente.\n- Hosting, dominio y mantenimiento se cobran por separado.\n- SEO básico incluido.\n- Español e inglés incluidos.\n- Garantía técnica de 30 días para errores relacionados con el desarrollo.\n- Soporte técnico adicional facturado por horas."
+    },
+    "custom": {
+      "title": "WordPress Personalizado",
+      "price": "Desde 2.500 €",
+      "features": [
+        "Tema personalizado desarrollado a partir de tu diseño de Figma",
+        "Funcionalidades personalizadas y tipos de contenido complejos",
+        "Integraciones con herramientas externas (CRM, APIs)",
+        "SEO técnico y cumplimiento RGPD"
+      ],
+      "delivery": "Plazo acordado después de definir el alcance.",
+      "note": "- Revisiones acordadas según el alcance del proyecto.\n- No incluye diseño.\n- Textos e imágenes se presupuestan aparte si no los aporta el cliente.\n- Hosting, dominio y mantenimiento se cobran por separado.\n- Español e inglés incluidos.\n- Garantía técnica de 30 días para errores relacionados con el desarrollo.\n- 1 mes de soporte técnico gratuito después de la entrega. El soporte adicional se factura por horas."
+    }
   }
+},
+    "stores": {
+      "technology": "WooCommerce / Shopify",
+      "title": "Tiendas online",
+      "subtitle": "Necesito una tienda online lista para vender",
+      "plans": {
+        "ready": {
+          "title": "Tienda Online Lista para Vender",
+          "price": "1.400 € – 1.900 €",
+          "features": [
+            "Configuración del tema base",
+            "Hasta 20 productos iniciales cargados",
+            "Pasarela de pago (Stripe, PayPal, Redsys)",
+            "Reglas de envío e impuestos"
+          ],
+          "delivery": "Entrega en 7–10 días laborables.",
+          "note": "- Incluye la carga inicial de hasta 20 productos.\n- El cliente debe proporcionar toda la información de los productos, descripciones, precios, imágenes y fichas técnicas completas, listas para su publicación.\n- Productos adicionales presupuestados aparte.\n- Hosting, dominio y mantenimiento no incluidos.\n- Suscripciones de plataformas, plugins y comisiones de pago externas no incluidas."
+        },
+        "standard": {
+          "title": "Tienda Online Estándar",
+          "price": "2.200 € – 2.800 €",
+          "features": [
+            "Hasta 100 productos iniciales cargados",
+            "Diseño personalizado sobre el tema base",
+            "Pasarela de pago (Stripe, PayPal, Redsys)",
+            "Reglas de envío e impuestos",
+            "Cumplimiento RGPD (cookies y textos legales)"
+          ],
+          "delivery": "Entrega en 10–12 días laborables.",
+          "note": "- Incluye la carga inicial de hasta 100 productos.\n- El cliente debe proporcionar toda la información de los productos, descripciones, precios, imágenes y fichas técnicas completas, listas para su publicación.\n- Productos adicionales presupuestados aparte.\n- Hosting, dominio y mantenimiento no incluidos.\n- Suscripciones de plataformas, plugins y comisiones de pago externas no incluidas."
+        },
+        "advanced": {
+          "title": "Tienda Online Avanzada",
+          "price": "3.200 € – 4.000 €",
+          "features": [
+            "Catálogos grandes con importación automática de productos",
+            "Una integración con ERP o marketplace",
+            "Tienda multidioma",
+            "SEO técnico integrado en el diseño"
+          ],
+          "delivery": "Entrega en 3–4 semanas.",
+          "note": "- El cliente debe proporcionar el catálogo completo, con descripciones, precios, imágenes y fichas técnicas, en un formato estructurado y listo para importar.\n- Limpieza, reorganización y adaptación de datos presupuestadas aparte.\n- Hosting, dominio y mantenimiento no incluidos.\n- Suscripciones de plataformas, plugins y comisiones de pago externas no incluidas."
+        },
+        "b2b": {
+          "title": "Tienda B2B / a Medida",
+          "price": "Desde 4.500 €",
+          "features": [
+            "Precios específicos por cliente",
+            "Catálogo privado",
+            "Pedidos recurrentes",
+            "Sincronización completa con tu sistema de gestión"
+          ],
+          "delivery": "Plazo acordado tras definir el alcance.",
+          "note": "- Cantidad de productos y alcance de la migración acordados según el proyecto.\n- El cliente debe proporcionar la información de productos, descripciones, precios, imágenes y fichas técnicas.\n- Preparación de datos y migración del catálogo presupuestadas aparte.\n- Hosting, dominio y mantenimiento no incluidos.\n- Suscripciones de plataformas, plugins y comisiones de pago externas no incluidas."
+        }
+      }
+    },
+    "api": {
+      "technology": "Node.js",
+      "title": "APIs e integraciones",
+      "subtitle": "Necesito una API o una integración",
+      "plans": {
+        "backend": {
+          "title": "API / Backend o Integración",
+          "price": "900 € – 3.500 €",
+          "features": [
+            "API REST segura",
+            "Conexión a base de datos o integración con una pasarela/CRM externo (p. ej. Stripe, HubSpot)",
+            "Documentación de endpoints"
+          ],
+          "delivery": "Entrega en 5–7 días laborables.",
+          "note": "- El precio final depende de la complejidad, número de endpoints y funcionalidades requeridas.\n- Incluye una integración externa; integraciones adicionales se presupuestan aparte.\n- El cliente debe proporcionar las credenciales, accesos y documentación de los servicios externos.\n- Los servicios, licencias y APIs de terceros no están incluidos en el precio.\n- No incluye desarrollo frontend ni interfaces de usuario.\n- Los cambios de alcance y funcionalidades adicionales se presupuestan por separado.\n- Los plazos de entrega pueden variar según la complejidad y la disponibilidad de los servicios externos.\n- Garantía técnica de 30 días para errores relacionados directamente con el desarrollo entregado.\n- Hosting, infraestructura y mantenimiento no incluidos."
+        }
+      }
+    },
+"apps": {
+  "technology": "React / Angular / Node.js",
+  "title": "Aplicaciones a medida y MVPs",
+  "subtitle": "Necesito una aplicación personalizada, SaaS o MVP",
+  "plans": {
+    "mvp": {
+      "title": "MVP / Prototipo funcional",
+      "price": "2.500 € – 6.000 €",
+"features": [
+  "Arquitectura backend y frontend adaptada a los requisitos del proyecto",
+  "Interfaz de usuario responsive y desarrollo de componentes personalizados",
+  "Sistema de autenticación, registro de usuarios y gestión de roles y permisos",
+  "Diseño e integración de bases de datos y modelos de información",
+  "Desarrollo de funcionalidades, módulos y lógica de negocio a medida",
+  "Paneles de administración y gestión de contenidos o datos",
+  "Integración con APIs y servicios externos según las necesidades del proyecto",
+  "Pruebas funcionales y despliegue de la aplicación en producción"
+],
+
+      "delivery": "Plazo variable según el alcance del proyecto.",
+      "note": "- El presupuesto final depende de la complejidad y funcionalidades acordadas.\n- El diseño UI/UX no está incluido; se requiere diseño aprobado o se presupuesta aparte.\n- El cliente debe proporcionar los contenidos, requisitos y recursos necesarios.\n- Integraciones complejas con servicios externos presupuestadas aparte.\n- Servicios externos, licencias y suscripciones no incluidos.\n- Hosting, infraestructura y mantenimiento no incluidos.\n- Nuevas funcionalidades o cambios de alcance se presupuestan por separado.\n- Garantía técnica de 30 días para errores relacionados directamente con el desarrollo entregado.\n- Soporte y mantenimiento posteriores presupuestados aparte."
+    }
+  }
+},
+"hours": {
+  "technology": "HORAS DE DESARROLLO",
+  "title": "Paquetes de horas",
+  "subtitle": "Horas de desarrollo flexibles para tus proyectos",
+  "priceNote": "Precio total · IVA no incluido",
+  "hoursLabel": "Horas incluidas:",
+  "rateLabel": "Tarifa por hora:",
+  "validityLabel": "Validez:",
+  "footer": "Soporte de desarrollo flexible.",
+  "cta": "Elegir este paquete",
+  "conditionsTitle": "Condiciones del servicio",
+  "conditions": "- Las horas pueden utilizarse para desarrollo, mantenimiento, corrección de errores, mejoras y nuevas funcionalidades.\n- Cada tarea se estima y comunica antes de comenzar.\n- El análisis, las pruebas, la depuración y las reuniones relacionadas con el proyecto también computan como horas.\n- Las horas deben consumirse dentro del periodo de validez de cada paquete; las horas no utilizadas caducan al finalizar dicho periodo.\n- Las horas son personales y no transferibles a otros clientes o proyectos.\n- Los trabajos que superen las horas disponibles requieren la aprobación de un presupuesto adicional.\n- Las licencias, suscripciones y servicios externos de terceros no están incluidos.\n- Las horas se descuentan según el tiempo real dedicado a cada tarea.\n- Los trabajos se programan según disponibilidad; la compra de un paquete no garantiza atención inmediata ni disponibilidad 24/7.",
+  "packs": {
+    "micro": {
+      "name": "Pack Micro / Urgente",
+      "hours": "10 horas",
+      "rate": "45 €/h",
+      "total": "450 €",
+      "validity": "1 mes"
+    },
+    "base": {
+      "name": "Pack Base",
+      "hours": "20 horas",
+      "rate": "40 €/h",
+      "total": "800 €",
+      "validity": "2 meses"
+    },
+    "pro": {
+      "name": "Pack Profesional",
+      "hours": "40 horas",
+      "rate": "38 €/h",
+      "total": "1.520 €",
+      "validity": "3 meses"
+    },
+    "agency": {
+      "name": "Pack Agencia / Escala",
+      "hours": "60 horas",
+      "rate": "35 €/h",
+      "total": "2.100 €",
+      "validity": "3 meses"
+    }
+  }
+}
+},
+  "PartnershipSection": {
+    "eyebrow": "07 / NUESTRO MODELO DE COLABORACIÓN",
+    "title": "Cómo funciona el modelo white-label con Masterias.",
+    "steps": {
+      "relationship": {
+        "label": "Tu relación con el cliente",
+        "title": "El cliente es tuyo",
+        "description": "Tú vendes, facturas y gestionas la relación con el cliente. Nosotros nunca aparecemos ante él."
+      },
+      "engineering": {
+        "label": "Nuestra ingeniería",
+        "title": "Nosotros desarrollamos",
+        "description": "Nuestro equipo diseña, desarrolla y prueba siguiendo tus estándares y directrices de marca."
+      },
+      "brand": {
+        "label": "Tu marca",
+        "title": "Tú entregas el resultado",
+        "description": "El producto final, la documentación y el soporte se entregan bajo el nombre de tu marca."
+      }
+    }
+  },
+  "PricingHero": {
+    "eyebrow": "PAQUETES TECNOLÓGICOS WHITE-LABEL",
+    "title": "Precios de Masterias",
+    "description": "Una página web, una tienda online o un producto a medida. Encuentra el punto de partida adecuado para tu próximo proyecto, entregado bajo tu propia marca.",
+    "badge": "Confidencial · Marca blanca · Escalable",
+    "navLabel": "Paquetes de precios",
+    "links": {
+      "websites": "Páginas web",
+      "onlineStores": "Tiendas online",
+      "customApps": "Aplicaciones a medida y MVP",
+      "apisRescue": "APIs y recuperación de proyectos",
+      "customPackage": "Paquete personalizado"
+    }
+  },
+  "ProblemSection": {
+    "eyebrow": "01 / EL PROBLEMA",
+    "title": "No necesitas contratar un equipo tecnológico interno.",
+    "description": "Reclutar desarrolladores es lento, caro y arriesgado. Tus clientes solicitan aplicaciones, plataformas e integraciones que no siempre puedes ofrecer. Y cada respuesta negativa supone ingresos que dejas escapar.",
+    "problems": {
+      "hiring": {
+        "title": "Contratar lleva tiempo",
+        "description": "Meses para encontrar, incorporar y retener talento técnico sénior."
+      },
+      "costs": {
+        "title": "Los costes fijos aumentan",
+        "description": "Los salarios siguen siendo un gasto incluso cuando disminuye la demanda de proyectos."
+      },
+      "opportunities": {
+        "title": "Se pierden oportunidades",
+        "description": "Los proyectos que quedan fuera de tus capacidades actuales terminan en manos de la competencia."
+      }
+    }
+  },
+  "SolutionSection": {
+    "eyebrow": "02 / LA SOLUCIÓN",
+    "title": {
+      "first": "Masterias desarrolla.",
+      "second": "Tú entregas."
+    },
+    "subtitle": "Bajo tu propia marca.",
+    "description": "Actuamos como tu departamento técnico invisible. Tu cliente ve tu agencia, tus procesos y tu nombre. Nosotros aportamos toda la ingeniería que hay detrás.",
+    "features": {
+      "whiteLabel": {
+        "title": "Marca blanca integral",
+        "description": "Sin branding de Masterias, nunca. El código, la documentación y la entrega final llevan tu identidad."
+      },
+      "scalability": {
+        "title": "Capacidad escalable",
+        "description": "Amplía recursos para proyectos grandes y redúcelos entre proyectos, sin costes estructurales."
+      },
+      "confidentiality": {
+        "title": "Confidencialidad estricta",
+        "description": "Acuerdos de confidencialidad (NDA) por defecto. Nunca contactamos directamente con tus clientes."
+      }
+    }
+  },
+  "CustomPackageArea": {
+    "label": "PAQUETE PERSONALIZADO",
+    "title": "Tu proyecto. Tu combinación.",
+    "description": "Combina los paquetes que necesitas o define un proyecto que no encaje en un paquete estándar: una web con blog, base de datos SQL, paginación, formulario de contacto, SEO y traducción.",
+    "price": "Precio de referencia: 2.500 €",
+    "priceNote": "Solo como referencia orientativa, no es un mínimo obligatorio.",
+    "details": "Presupuesto cerrado después de una llamada. Acordamos el alcance por escrito y te enviamos un presupuesto definitivo. Cualquier elemento fuera de ese alcance se presupuesta por separado.",
+    "primaryButton": "Iniciar una colaboración",
+    "secondaryButton": "Hablar sobre tu proyecto"
+},
+"ContactPlans": {
+  "plan": "Plan de interés",
+  "selectPlan": "Selecciona un plan",
+  "optional": "opcional",
+  "planGroups": {
+    "wordpress": "WordPress",
+    "stores": "Tiendas online (WooCommerce / Shopify)",
+    "api": "APIs e integraciones (Node.js)",
+    "apps": "Aplicaciones a medida y MVPs (React / Angular / Node.js)",
+    "hours": "Paquetes de horas de desarrollo"
+  },
+  "plans": {
+    "landingExpress": { "name": "Landing Page Express", "price": "450 € – 550 €" },
+    "corporateBase": { "name": "Web Corporativa Base", "price": "900 € – 1.200 €" },
+    "corporatePlus": { "name": "Web Corporativa Plus", "price": "1.500 € – 1.900 €" },
+    "wpCustom": { "name": "WordPress Personalizado", "price": "Desde 2.500 €" },
+    "storeReady": { "name": "Tienda Online Lista para Vender", "price": "1.400 € – 1.900 €" },
+    "storeStandard": { "name": "Tienda Online Estándar", "price": "2.200 € – 2.800 €" },
+    "storeAdvanced": { "name": "Tienda Online Avanzada", "price": "3.200 € – 4.000 €" },
+    "storeB2B": { "name": "Tienda B2B / a Medida", "price": "Desde 4.500 €" },
+    "apiBackend": { "name": "API / Backend o Integración", "price": "900 € – 3.500 €" },
+    "mvp": { "name": "MVP / Prototipo funcional", "price": "2.500 € – 6.000 €" },
+    "hoursMicro": { "name": "Pack Micro / Urgente", "price": "450 €" },
+    "hoursBase": { "name": "Pack Base", "price": "800 €" },
+    "hoursPro": { "name": "Pack Profesional", "price": "1.520 €" },
+    "hoursAgency": { "name": "Pack Agencia / Escala", "price": "2.100 €" },
+    "hoursCustom": { "name": "Paquete Personalizado", "price": "Precio de referencia: 2.500 €" }
+  }
+},
+"ServicesSection": {
+  "eyebrow": "03 / SERVICIOS",
+  "title": "Lo que podemos construir para ti.",
+  "code": {
+    "vision": "tu visión",
+    "engineering": "nuestra ingeniería"
+  },
+  "items": {
+    "web": {
+      "title": "Plataformas web",
+      "description": "Aplicaciones web a medida, portales, paneles de control y productos SaaS."
+    },
+    "mobile": {
+      "title": "Apps móviles",
+      "description": "Apps para iOS y Android creadas para ofrecer rendimiento y escalar."
+    },
+    "ecommerce": {
+      "title": "E-commerce",
+      "description": "Tiendas, marketplaces y flujos de pago adaptados al negocio."
+    },
+    "ai": {
+      "title": "Soluciones de IA",
+      "description": "Asistentes, automatizaciones y funciones de IA integradas en productos."
+    },
+    "integrations": {
+      "title": "Integraciones y automatización",
+      "description": "APIs, CRMs, ERPs y flujos de trabajo conectados de extremo a extremo."
+    },
+    "cloud": {
+      "title": "Cloud y mantenimiento",
+      "description": "Alojamiento, monitorización, seguridad y soporte a largo plazo."
+    }
+  }
+}
 }

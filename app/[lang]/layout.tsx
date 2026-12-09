@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import Navbar from "../navigation-bar/navigation-bar";
 import { QueryProvider } from "../query-provider";
+import WhatsAppButton from "../Whatsapp/Whatsapp";
 
 type Props = {
     children: React.ReactNode;
@@ -33,6 +34,7 @@ export default async function LangLayout({
                     <QueryProvider>
                         <Navbar />
                         {children}
+                        <WhatsAppButton/>
                     </QueryProvider>
                 </NextIntlClientProvider>
             </body>

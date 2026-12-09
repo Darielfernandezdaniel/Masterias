@@ -27,7 +27,7 @@
   gap: 15px;
   margin-right: 20px;
 
-  @media (max-width: 768px) {
+  @media (max-width: 831px) {
     display: none;
   }
 }
@@ -53,7 +53,7 @@
     outline: none;
   }
 
-  @media (max-width: 768px) {
+  @media (max-width: 831px) {
     width: 90%;
     text-align: center;
   }
@@ -69,7 +69,7 @@
   padding: 4px;
   margin-right: 20px;
 
-  @media (max-width: 768px) {
+  @media (max-width: 831px) {
     display: flex;
   }
 }
@@ -99,13 +99,13 @@
   max-height: 0;
   transition: max-height 0.4s ease, padding 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
 
-  @media (min-width: 769px) {
+  @media (min-width: 831px) {
     display: none;
   }
 }
 
 .mobileViewOpen {
-  max-height: 400px;
+  max-height: 500px;
   padding: 1.5rem 0;
   border-bottom-color: rgba($soft-blue-color, 0.35);
   box-shadow: 0 20px 60px -20px rgba($accent-cyan, 0.25);
@@ -126,8 +126,8 @@
 .languageButton {
   background: transparent;
   border: 1px solid rgba($white-color, 0.25);
-  border-radius: 6px;
-  padding: 6px 12px;
+  border-radius: 50%;
+  padding: 12px 12px;
   cursor: pointer;
   font-family: "Space Grotesk", sans-serif;
   font-weight: 600;

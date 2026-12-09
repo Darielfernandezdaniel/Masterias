@@ -38,9 +38,35 @@ export const contactSchema = (t: (key: string) => string) => z.object({
     'CRM Integration',
     'Automation',
     'Roles & Permissions System',
+    'Admin Panels & Dashboards',
+    'Online Store (E-commerce)',
+    'Database & Custom Backend',
+    'System Integrations',
+    'Email & Notifications',
+    'Deployment, Hosting & Maintenance',
+    'SEO',
+    'Legacy & Spreadsheet Migration',
   ], {
     error: t('serviceInvalid'),
-  }),
+  }).or(z.literal('')).optional(),
+
+  plan: z.enum([
+    'websitesLanding',
+    'websitesCorporateBase',
+    'websitesCorporatePlus',
+    'websitesCustom',
+    'storesReady',
+    'storesStandard',
+    'storesAdvanced',
+    'storesB2b',
+    'apiBackend',
+    'customAppsMvp',
+    'hoursMicro',
+    'hoursBase',
+    'hoursPro',
+    'hoursAgency',
+    'customPackage',
+  ]).or(z.literal('')).optional(),
 });
 
 export type ContactFormData = z.infer<ReturnType<typeof contactSchema>>;

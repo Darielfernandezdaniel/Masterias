@@ -1,0 +1,81 @@
+.header {
+  text-align: center;
+}
+
+.title {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.steps {
+  --gap: 56px;
+
+  position: relative;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: var(--gap);
+  margin-top: 64px;
+
+  // Línea que conecta los tres círculos
+  &::before {
+    content: "";
+    position: absolute;
+    top: 48px;
+    left: calc((100% - 2 * var(--gap)) / 6);
+    right: calc((100% - 2 * var(--gap)) / 6);
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      var(--color-border),
+      color-mix(in srgb, var(--color-accent) 40%, var(--color-border)) 50%,
+      transparent
+    );
+  }
+}
+
+.step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.circle {
+  display: grid;
+  place-items: center;
+  width: 96px;
+  height: 96px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  background: var(--color-bg-primary);
+}
+
+.highlight {
+  border-color: color-mix(in srgb, var(--color-accent) 60%, transparent);
+  background: color-mix(in srgb, var(--color-bg-icon) 40%, var(--color-bg-primary));
+  box-shadow: 0 0 28px color-mix(in srgb, var(--color-accent) 30%, transparent);
+}
+
+.label {
+  margin: 24px 0 8px;
+  font-size: 13px;
+  color: var(--color-accent);
+}
+
+.text {
+  max-width: 320px;
+}
+
+@media (max-width: 768px) {
+  .steps {
+    grid-template-columns: 1fr;
+    row-gap: 48px;
+    margin-top: 48px;
+
+    &::before {
+      display: none;
+    }
+  }
+}
