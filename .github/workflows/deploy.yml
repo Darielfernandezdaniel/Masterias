@@ -1,10 +1,9 @@
+name: Deploy Next.js to FTP
+
 on:
   push:
     branches:
       - main
-
-permissions:
-  contents: read
 
 jobs:
   deploy:
@@ -14,20 +13,19 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # ---- BUILD DE PRODUCCIÓN (inicio) ----
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: 'npm'
 
       - name: Install dependencies
         run: npm ci
 
       - name: Build
-        run: npm run build   # genera la carpeta .next
+        run: npm run build
         env:
           NEXT_PUBLIC_API_URL: ${{ vars.NEXT_PUBLIC_API_URL }}
-      # ---- BUILD DE PRODUCCIÓN (fin) ----
 
       - name: Deploy via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
@@ -38,3 +36,10 @@ jobs:
           protocol: ftps
           local-dir: ./.next/
           server-dir: ./.next/
+          # Aquí está la magia: le decimos que NO ignore archivos ocultos (como .next)
+          # y que suba todo sin filtros raros.
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/node_modules/**
+            !.next/**
