@@ -227,7 +227,6 @@ export function BytesBackground() {
           height={300}
           fetchPriority="high"
           decoding="sync"
-          priority
         />
         <span className={styles.available}>
           <div className={styles.pulsatingSphere}></div>
