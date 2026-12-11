@@ -97,3 +97,10 @@ a {
   color: var(--color-text-secondary);
 }
 
+.heroWrapper {
+  position: relative;
+  width: 100%;
+  height: min(100vh, 1000px);
+  overflow: hidden;
+  background: #0a0a0a;
+}

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { BytesBackground } from "../bytesBackground/bytesBackground";
 import { SphereMenu } from "../dataSphere/dataSphere";
 import { Footer } from "../footer/footer";
 import ProblemSection from "../problemSolving/problemSection";
@@ -7,6 +6,10 @@ import SolutionSection from "../solutionSection/solutionSection";
 import ServicesSection from "../BuildProject/ServicesSection";
 import PartnershipSection from "../PartnershipSection/PartnershipSection";
 import WhatsAppButton from "../Whatsapp/Whatsapp";
+import HeroContent from "../Hero/HeroContent";
+import dynamic from "next/dynamic";
+import BytesCanvas from "../BytesCanvas/BytesCanvas";
+import BytesClientCanvas from "../BytesCanvas/bytesClientCanvas";
 
 const content = {
   es: {
@@ -69,11 +72,16 @@ export async function generateMetadata({
   };
 }
 
+
+
 export default function Home() {
   return (
     <>
       <main>
-        <BytesBackground />
+        <div className="heroWrapper">
+          <BytesClientCanvas />
+          <HeroContent />
+        </div>
         <div className ="asd">
         <ProblemSection/>
         <SolutionSection/>
